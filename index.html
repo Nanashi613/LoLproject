@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoL Multi-Account Tracker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #0b0e14; color: #e2e8f0; font-family: system-ui, -apple-system, sans-serif; }
+    .card { background-color: #131822; border: 1px solid #1e2636; border-radius: 0.75rem; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-thumb { background: #2d3748; border-radius: 3px; }
+  </style>
+</head>
+<body class="min-h-screen p-4 md:p-8 max-w-7xl mx-auto">
+
+  <!-- Header -->
+  <header class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+    <div>
+      <h1 class="text-2xl font-bold text-white tracking-tight">LoL Multi-Account Tracker</h1>
+      <p id="last-updated" class="text-xs text-slate-400 mt-1">Cargando datos...</p>
+    </div>
+    <div id="account-filters" class="flex flex-wrap gap-2"></div>
+  </header>
+
+  <!-- Tarjetas de Cuentas / Elo -->
+  <section id="accounts-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8"></section>
+
+  <!-- Sección Principal: Campeones + Matchups -->
+  <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+
+    <!-- Lista de Campeones -->
+    <div class="card p-4 lg:col-span-5 flex flex-col max-h-[640px]">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-semibold text-white">Campeones más jugados</h2>
+        <input id="champ-search" type="text" placeholder="Buscar campeón..."
+          class="bg-[#0b0e14] border border-[#1e2636] rounded px-2.5 py-1 text-xs text-slate-200 focus:outline-none focus:border-sky-500" />
+      </div>
+      <div id="champions-list" class="space-y-2 overflow-y-auto pr-1 flex-1"></div>
+    </div>
+
+    <!-- Detalle de Campeón, Líneas y Matchups -->
+    <div class="card p-5 lg:col-span-7 flex flex-col max-h-[640px]">
+      <div id="champ-detail-header" class="border-b border-[#1e2636] pb-4 mb-4"></div>
+
+      <!-- Filtro de Línea -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <div id="lane-tabs" class="flex flex-wrap gap-1.5"></div>
+        <input id="matchup-search" type="text" placeholder="Filtrar rival..."
+          class="bg-[#0b0e14] border border-[#1e2636] rounded px-2.5 py-1 text-xs text-slate-200 focus:outline-none focus:border-sky-500" />
+      </div>
+
+      <!-- Columnas Mejores y Peores Matchups -->
+      <div id="matchups-container" class="overflow-y-auto pr-1 flex-1"></div>
+    </div>
+  </section>
+
+  <!-- Últimas Partidas -->
+  <section class="card p-5">
+    <h2 class="font-semibold text-white mb-4">Últimas partidas jugadas</h2>
+    <div id="matches-list" class="space-y-2"></div>
+  </section>
+
+  <script>
+    let rawData = null;
+    let selectedAccount = "ALL";
+    let selectedChamp = null;
+    let selectedLane = "ALL";
+
+    const TIER_COLORS = {
+      IRON: "text-stone-400", BRONZE: "text-amber-600", SILVER: "text-slate-300",
+      GOLD: "text-yellow-400", PLATINUM: "text-teal-400", EMERALD: "text-emerald-400",
+      DIAMOND: "text-sky-400", MASTER: "text-purple-400", GRANDMASTER: "text-red-400",
+      CHALLENGER: "text-amber-300", UNRANKED: "text-slate-500"
+    };
+
+    function fixChampKey(name) {
+      if (!name) return "";
+      if (name === "FiddleSticks") return "Fiddlesticks";
+      return name;
+    }
+
+    function champIconUrl(champ) {
+      const v = rawData?.ddragon_version || "14.24.1";
+      return `https://ddragon.leagueoflegends.com/cdn/${v}/img/champion/${fixChampKey(champ)}.png`;
+    }
+
+    function wrColor(wr) {
+      if (wr >= 60) return "text-amber-400";
+      if (wr >= 52) return "text-emerald-400";
+      if (wr >= 48) return "text-sky-400";
+      return "text-rose-400";
+    }
+
+    function getAggregatedChampions() {
+      const accounts = Object.values(rawData.accounts_data);
+      const filtered = selectedAccount === "ALL"
+        ? accounts
+        : accounts.filter(a => a.riot_id === selectedAccount);
+
+      const agg = {};
+      for (const acc of filtered) {
+        for (const [champ, cData] of Object.entries(acc.champions || {})) {
+          if (!agg[champ]) agg[champ] = { games: 0, wins: 0, kills: 0, deaths: 0, assists: 0, lanes: {} };
+          for (const [lane, lData] of Object.entries(cData.lanes || {})) {
+            agg[champ].games += lData.games;
+            agg[champ].wins += lData.wins;
+            agg[champ].kills += lData.kills;
+            agg[champ].deaths += lData.deaths;
+            agg[champ].assists += lData.assists;
+
+            if (!agg[champ].lanes[lane]) {
+              agg[champ].lanes[lane] = { games: 0, wins: 0, kills: 0, deaths: 0, assists: 0, matchups: {} };
+            }
+            const targetLane = agg[champ].lanes[lane];
+            targetLane.games += lData.games;
+            targetLane.wins += lData.wins;
+            targetLane.kills += lData.kills;
+            targetLane.deaths += lData.deaths;
+            targetLane.assists += lData.assists;
+
+            for (const [enemy, mData] of Object.entries(lData.matchups || {})) {
+              if (!targetLane.matchups[enemy]) targetLane.matchups[enemy] = { games: 0, wins: 0 };
+              targetLane.matchups[enemy].games += mData.games;
+              targetLane.matchups[enemy].wins += mData.wins;
+            }
+          }
+        }
+      }
+      return agg;
+    }
+
+    function renderAccountFilters() {
+      const container = document.getElementById("account-filters");
+      const accounts = Object.keys(rawData.accounts_data);
+      const buttons = ["ALL", ...accounts].map(id => {
+        const active = selectedAccount === id;
+        const label = id === "ALL" ? "Todas las cuentas" : id;
+        return `<button onclick="setAccount('${id}')" class="px-3 py-1.5 rounded-lg text-xs font-medium transition ${
+          active ? "bg-sky-600 text-white" : "bg-[#131822] text-slate-300 border border-[#1e2636] hover:border-slate-500"
+        }">${label}</button>`;
+      });
+      container.innerHTML = buttons.join("");
+    }
+
+    function renderAccountsGrid() {
+      const container = document.getElementById("accounts-grid");
+      const accounts = Object.values(rawData.accounts_data);
+      container.innerHTML = accounts.map(acc => {
+        const r = acc.rank;
+        const total = r.wins + r.losses;
+        const wr = total > 0 ? Math.round((r.wins / total) * 100) : 0;
+        const tierColor = TIER_COLORS[r.tier] || "text-slate-300";
+        return `
+          <div class="card p-4 flex items-center justify-between">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-white">${acc.riot_id}</span>
+                <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#1e2636] text-slate-400">${acc.platform}</span>
+              </div>
+              <div class="mt-2 font-semibold ${tierColor}">
+                ${r.tier} ${r.rank} ${r.tier !== "UNRANKED" ? `<span class="text-slate-300 font-normal">· ${r.lp} LP</span>` : ""}
+              </div>
+              <div class="text-xs text-slate-400 mt-0.5">
+                ${total > 0 ? `${r.wins}V - ${r.losses}D (<span class="${wrColor(wr)} font-medium">${wr}% WR</span>)` : "Sin partidas SoloQ"}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderChampionsList() {
+      const agg = getAggregatedChampions();
+      const search = document.getElementById("champ-search").value.toLowerCase();
+      const sorted = Object.entries(agg)
+        .filter(([name]) => name.toLowerCase().includes(search))
+        .sort((a, b) => b[1].games - a[1].games);
+
+      if (!selectedChamp || !agg[selectedChamp]) {
+        selectedChamp = sorted.length > 0 ? sorted[0][0] : null;
+      }
+
+      const container = document.getElementById("champions-list");
+      if (sorted.length === 0) {
+        container.innerHTML = `<p class="text-sm text-slate-500">No hay partidas registradas aún.</p>`;
+        return;
+      }
+
+      container.innerHTML = sorted.map(([champ, stats]) => {
+        const wr = Math.round((stats.wins / stats.games) * 100);
+        const kda = ((stats.kills + stats.assists) / Math.max(1, stats.deaths)).toFixed(2);
+        const isSelected = champ === selectedChamp;
+        const laneBadges = Object.entries(stats.lanes)
+          .sort((a, b) => b[1].games - a[1].games)
+          .map(([l, ls]) => `<span class="text-[10px] px-1.5 py-0.5 rounded bg-[#0b0e14] text-slate-300 border border-[#1e2636]">${l} (${ls.games})</span>`)
+          .join(" ");
+
+        return `
+          <div onclick="selectChampion('${champ}')" class="p-2.5 rounded-lg cursor-pointer transition flex items-center justify-between ${
+            isSelected ? "bg-[#1e2636] border border-sky-500/50" : "bg-[#0b0e14]/60 hover:bg-[#1a2130] border border-transparent"
+          }">
+            <div class="flex items-center gap-3">
+              <img src="${champIconUrl(champ)}" alt="${champ}" class="w-10 h-10 rounded-lg object-cover bg-slate-800" />
+              <div>
+                <div class="font-semibold text-sm text-white">${champ}</div>
+                <div class="flex flex-wrap gap-1 mt-1">${laneBadges}</div>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="text-sm font-bold ${wrColor(wr)}">${wr}% WR</div>
+              <div class="text-xs text-slate-400">${stats.games} partidas · ${kda} KDA</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderChampionDetail() {
+      const agg = getAggregatedChampions();
+      const headerEl = document.getElementById("champ-detail-header");
+      const tabsEl = document.getElementById("lane-tabs");
+      const matchupsEl = document.getElementById("matchups-container");
+
+      if (!selectedChamp || !agg[selectedChamp]) {
+        headerEl.innerHTML = `<p class="text-slate-400 text-sm">Selecciona un campeón para ver sus líneas y matchups.</p>`;
+        tabsEl.innerHTML = "";
+        matchupsEl.innerHTML = "";
+        return;
+      }
+
+      const cStats = agg[selectedChamp];
+      const lanes = Object.keys(cStats.lanes);
+      if (selectedLane !== "ALL" && !lanes.includes(selectedLane)) {
+        selectedLane = "ALL";
+      }
+
+      // Calcular stats según la línea elegida
+      let activeStats = { games: 0, wins: 0, kills: 0, deaths: 0, assists: 0, matchups: {} };
+      const lanesToSum = selectedLane === "ALL" ? lanes : [selectedLane];
+      for (const l of lanesToSum) {
+        const ls = cStats.lanes[l];
+        activeStats.games += ls.games;
+        activeStats.wins += ls.wins;
+        activeStats.kills += ls.kills;
+        activeStats.deaths += ls.deaths;
+        activeStats.assists += ls.assists;
+        for (const [enemy, m] of Object.entries(ls.matchups)) {
+          if (!activeStats.matchups[enemy]) activeStats.matchups[enemy] = { games: 0, wins: 0 };
+          activeStats.matchups[enemy].games += m.games;
+          activeStats.matchups[enemy].wins += m.wins;
+        }
+      }
+
+      const wr = Math.round((activeStats.wins / activeStats.games) * 100);
+      const kda = ((activeStats.kills + activeStats.assists) / Math.max(1, activeStats.deaths)).toFixed(2);
+
+      headerEl.innerHTML = `
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3.5">
+            <img src="${champIconUrl(selectedChamp)}" class="w-14 h-14 rounded-xl border border-[#2d3748]" />
+            <div>
+              <h3 class="text-xl font-bold text-white">${selectedChamp}</h3>
+              <p class="text-xs text-slate-400 mt-0.5">
+                ${activeStats.wins}V - ${activeStats.games - activeStats.wins}D (${activeStats.games} partidas) · <span class="text-slate-200">${kda} KDA</span>
+              </p>
+            </div>
+          </div>
+          <div class="text-right">
+            <span class="text-2xl font-bold ${wrColor(wr)}">${wr}%</span>
+            <div class="text-[11px] text-slate-400">Winrate</div>
+          </div>
+        </div>
+      `;
+
+      // Pestañas de líneas
+      const allTabs = ["ALL", ...lanes];
+      tabsEl.innerHTML = allTabs.map(l => {
+        const active = selectedLane === l;
+        const label = l === "ALL" ? `Todas (${cStats.games})` : `${l} (${cStats.lanes[l].games})`;
+        return `<button onclick="setLane('${l}')" class="px-2.5 py-1 rounded text-xs font-medium transition ${
+          active ? "bg-sky-600 text-white" : "bg-[#0b0e14] text-slate-400 border border-[#1e2636] hover:text-white"
+        }">${label}</button>`;
+      }).join("");
+
+      // Lista de matchups ordenada
+      const searchEnemy = document.getElementById("matchup-search").value.toLowerCase();
+      const matchupList = Object.entries(activeStats.matchups)
+        .filter(([enemy]) => enemy.toLowerCase().includes(searchEnemy))
+        .map(([enemy, m]) => ({
+          enemy,
+          games: m.games,
+          wins: m.wins,
+          losses: m.games - m.wins,
+          wr: Math.round((m.wins / m.games) * 100)
+        }))
+        .sort((a, b) => b.wr - a.wr || b.games - a.games);
+
+      if (matchupList.length === 0) {
+        matchupsEl.innerHTML = `<p class="text-sm text-slate-500">No hay datos de rivales directos para esta selección.</p>`;
+        return;
+      }
+
+      const best = matchupList.filter(m => m.wr >= 50);
+      const worst = [...matchupList].filter(m => m.wr < 50).sort((a, b) => a.wr - b.wr || b.games - a.games);
+
+      const renderMatchupRow = (m) => `
+        <div class="flex items-center justify-between p-2 rounded-lg bg-[#0b0e14] border border-[#1e2636]">
+          <div class="flex items-center gap-2.5">
+            <img src="${champIconUrl(m.enemy)}" class="w-8 h-8 rounded object-cover" />
+            <div>
+              <div class="text-xs font-semibold text-white">vs ${m.enemy}</div>
+              <div class="text-[11px] text-slate-400">${m.wins}V - ${m.losses}D (${m.games})</div>
+            </div>
+          </div>
+          <span class="text-xs font-bold ${wrColor(m.wr)}">${m.wr}%</span>
+        </div>
+      `;
+
+      matchupsEl.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-2">Mejor rendimiento (≥50%)</h4>
+            <div class="space-y-2">${best.length ? best.map(renderMatchupRow).join("") : '<p class="text-xs text-slate-500">Sin matchups ≥50% aún</p>'}</div>
+          </div>
+          <div>
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-rose-400 mb-2">Peor rendimiento (<50%)</h4>
+            <div class="space-y-2">${worst.length ? worst.map(renderMatchupRow).join("") : '<p class="text-xs text-slate-500">Sin matchups <50% aún</p>'}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderRecentMatches() {
+      const container = document.getElementById("matches-list");
+      const accounts = Object.values(rawData.accounts_data);
+      const filtered = selectedAccount === "ALL"
+        ? accounts
+        : accounts.filter(a => a.riot_id === selectedAccount);
+
+      let matches = [];
+      for (const acc of filtered) {
+        for (const m of acc.recent_matches || []) {
+          matches.push({ ...m, riot_id: acc.riot_id });
+        }
+      }
+      matches.sort((a, b) => b.timestamp - a.timestamp);
+      matches = matches.slice(0, 15);
+
+      container.innerHTML = matches.map(m => {
+        const bg = m.win ? "border-l-4 border-l-emerald-500 bg-emerald-950/15" : "border-l-4 border-l-rose-500 bg-rose-950/15";
+        const opponentHtml = m.opponent
+          ? `<div class="flex items-center gap-1.5 text-xs text-slate-400">
+               <span>vs</span>
+               <img src="${champIconUrl(m.opponent)}" class="w-6 h-6 rounded" title="${m.opponent}" />
+               <span class="hidden sm:inline">${m.opponent}</span>
+             </div>`
+          : `<span class="text-xs text-slate-500">Sin rival de línea</span>`;
+
+        return `
+          <div class="p-2.5 rounded-lg border border-[#1e2636] ${bg} flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <img src="${champIconUrl(m.champion)}" class="w-9 h-9 rounded-lg" />
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="font-semibold text-sm text-white">${m.champion}</span>
+                  <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#1e2636] text-sky-300 font-medium">${m.lane}</span>
+                  <span class="text-[11px] text-slate-400">${m.riot_id}</span>
+                </div>
+                <div class="text-xs text-slate-300 mt-0.5">KDA: <span class="font-mono font-semibold">${m.kda}</span></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              ${opponentHtml}
+              <span class="text-xs font-bold ${m.win ? "text-emerald-400" : "text-rose-400"} w-16 text-right">
+                ${m.win ? "VICTORIA" : "DERROTA"}
+              </span>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function setAccount(id) {
+      selectedAccount = id;
+      renderAll();
+    }
+
+    function selectChampion(champ) {
+      selectedChamp = champ;
+      selectedLane = "ALL";
+      renderChampionsList();
+      renderChampionDetail();
+    }
+
+    function setLane(lane) {
+      selectedLane = lane;
+      renderChampionDetail();
+    }
+
+    function renderAll() {
+      renderAccountFilters();
+      renderAccountsGrid();
+      renderChampionsList();
+      renderChampionDetail();
+      renderRecentMatches();
+    }
+
+    document.getElementById("champ-search").addEventListener("input", renderChampionsList);
+    document.getElementById("matchup-search").addEventListener("input", renderChampionDetail);
+
+    fetch("./data.json?t=" + Date.now())
+      .then(res => res.json())
+      .then(data => {
+        rawData = data;
+        document.getElementById("last-updated").textContent = `Última actualización: ${data.updated_at}`;
+        renderAll();
+      })
+      .catch(() => {
+        document.getElementById("last-updated").textContent = "Aún no se ha generado data.json. Ejecuta el workflow en GitHub Actions.";
+      });
+  </script>
+</body>
+</html>
