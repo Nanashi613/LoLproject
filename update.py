@@ -10,8 +10,11 @@ HEADERS = {"X-Riot-Token": API_KEY}
 
 # Configura tus cuentas aquí:
 ACCOUNTS = [
-    {"name": "TuCuentaPrincipal", "tag": "LAS", "platform": "la2", "region": "americas"},
-    {"name": "TuSmurf", "tag": "LAS", "platform": "la2", "region": "americas"},
+    {"name": "Nanashi", "CERT": "LAS", "platform": "la2", "region": "americas"},
+    {"name": "ICE MELT", "LAS": "LAS", "platform": "la2", "region": "americas"},
+    {"name": "Rain雨", "71st": "LAS", "platform": "la2", "region": "americas"},
+    {"name": "PONGAN PHONK", "AURA": "LAS", "platform": "la2", "region": "americas"},
+    
 ]
 
 LANE_MAP = {
