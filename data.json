@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 20:03 UTC",
-  "ddragon_version": "16.23.1",
+  "updated_at": "2026-12-09 04:19 UTC",
+  "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
     "Nanashi#cert:LA2_1642629971",
@@ -119,7 +119,8 @@
     "PONGAN PHONK#aura:LA2_1638996044",
     "PONGAN PHONK#aura:LA2_1638995170",
     "PONGAN PHONK#aura:LA2_1638987815",
-    "PONGAN PHONK#aura:LA2_1638988457"
+    "PONGAN PHONK#aura:LA2_1638988457",
+    "Nanashi#cert:LA2_1642937779"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -133,6 +134,16 @@
         "losses": 164
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1642937779",
+          "timestamp": 1796775921849,
+          "champion": "Vayne",
+          "lane": "TOP",
+          "opponent": "Zaahen",
+          "win": true,
+          "kda": "13/13/16",
+          "queue_id": 440
+        },
         {
           "match_id": "LA2_1642638785",
           "timestamp": 1796688192672,
@@ -372,16 +383,6 @@
           "win": true,
           "kda": "19/5/8",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1641569647",
-          "timestamp": 1796304292067,
-          "champion": "KogMaw",
-          "lane": "MID",
-          "opponent": "Zed",
-          "win": false,
-          "kda": "1/7/4",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -570,6 +571,19 @@
                 "Galio": {
                   "games": 1,
                   "wins": 0
+                }
+              }
+            },
+            "TOP": {
+              "games": 1,
+              "wins": 1,
+              "kills": 13,
+              "deaths": 13,
+              "assists": 16,
+              "matchups": {
+                "Zaahen": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
