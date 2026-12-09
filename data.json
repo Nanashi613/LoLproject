@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 04:19 UTC",
+  "updated_at": "2026-12-09 18:10 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -120,7 +120,10 @@
     "PONGAN PHONK#aura:LA2_1638995170",
     "PONGAN PHONK#aura:LA2_1638987815",
     "PONGAN PHONK#aura:LA2_1638988457",
-    "Nanashi#cert:LA2_1642937779"
+    "Nanashi#cert:LA2_1642937779",
+    "ICE MELT#las:LA2_1643113820",
+    "ICE MELT#las:LA2_1643103824",
+    "PONGAN PHONK#aura:LA2_1643099807"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -826,11 +829,31 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 45,
-        "wins": 14,
-        "losses": 9
+        "lp": 61,
+        "wins": 15,
+        "losses": 10
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1643113820",
+          "timestamp": 1796839067898,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Fizz",
+          "win": false,
+          "kda": "17/9/5",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1643103824",
+          "timestamp": 1796836639676,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Katarina",
+          "win": true,
+          "kda": "7/9/11",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1642545147",
           "timestamp": 1796660012802,
@@ -1060,26 +1083,6 @@
           "win": true,
           "kda": "8/3/10",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614511972",
-          "timestamp": 1785860101204,
-          "champion": "Qiyana",
-          "lane": "MID",
-          "opponent": "Naafiri",
-          "win": true,
-          "kda": "0/0/0",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614447031",
-          "timestamp": 1785816923628,
-          "champion": "Camille",
-          "lane": "SUPP",
-          "opponent": "Leona",
-          "win": true,
-          "kda": "7/5/20",
-          "queue_id": 440
         }
       ],
       "champions": {
@@ -1103,17 +1106,25 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 2,
-              "kills": 29,
-              "deaths": 11,
-              "assists": 22,
+              "games": 4,
+              "wins": 3,
+              "kills": 53,
+              "deaths": 29,
+              "assists": 38,
               "matchups": {
                 "Orianna": {
                   "games": 1,
                   "wins": 1
                 },
                 "Viktor": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Fizz": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Katarina": {
                   "games": 1,
                   "wins": 1
                 }
@@ -2170,11 +2181,21 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 25,
+        "lp": 6,
         "wins": 144,
-        "losses": 118
+        "losses": 119
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1643099807",
+          "timestamp": 1796833553850,
+          "champion": "Kalista",
+          "lane": "ADC",
+          "opponent": "Jhin",
+          "win": false,
+          "kda": "6/8/5",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1641674941",
           "timestamp": 1796344130158,
@@ -2413,16 +2434,6 @@
           "opponent": "TwistedFate",
           "win": true,
           "kda": "2/0/1",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1639223579",
-          "timestamp": 1795354086055,
-          "champion": "Ezreal",
-          "lane": "ADC",
-          "opponent": "Ziggs",
-          "win": false,
-          "kda": "5/6/3",
           "queue_id": 420
         }
       ],
@@ -2770,6 +2781,23 @@
               "assists": 1,
               "matchups": {
                 "Galio": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Kalista": {
+          "lanes": {
+            "ADC": {
+              "games": 1,
+              "wins": 0,
+              "kills": 6,
+              "deaths": 8,
+              "assists": 5,
+              "matchups": {
+                "Jhin": {
                   "games": 1,
                   "wins": 0
                 }
