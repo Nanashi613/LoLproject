@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:43 UTC",
+  "updated_at": "2026-12-11 01:23 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -123,7 +123,14 @@
     "Nanashi#cert:LA2_1642937779",
     "ICE MELT#las:LA2_1643113820",
     "ICE MELT#las:LA2_1643103824",
-    "PONGAN PHONK#aura:LA2_1643099807"
+    "PONGAN PHONK#aura:LA2_1643099807",
+    "Nanashi#cert:LA2_1643451061",
+    "Nanashi#cert:LA2_1643450031",
+    "Nanashi#cert:LA2_1643434118",
+    "Nanashi#cert:LA2_1643425407",
+    "Nanashi#cert:LA2_1643409558",
+    "Nanashi#cert:LA2_1643403056",
+    "Nanashi#cert:LA2_1643390808"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -137,6 +144,76 @@
         "losses": 164
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1643451061",
+          "timestamp": 1796946671946,
+          "champion": "Annie",
+          "lane": "MID",
+          "opponent": "Ahri",
+          "win": false,
+          "kda": "6/10/16",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1643450031",
+          "timestamp": 1796944062235,
+          "champion": "Fizz",
+          "lane": "MID",
+          "opponent": "Aurora",
+          "win": true,
+          "kda": "0/0/0",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1643434118",
+          "timestamp": 1796943281778,
+          "champion": "Tryndamere",
+          "lane": "TOP",
+          "opponent": "Anivia",
+          "win": false,
+          "kda": "19/12/7",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1643425407",
+          "timestamp": 1796940708596,
+          "champion": "Yasuo",
+          "lane": "MID",
+          "opponent": "Ezreal",
+          "win": true,
+          "kda": "13/5/12",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1643409558",
+          "timestamp": 1796937869478,
+          "champion": "Akshan",
+          "lane": "MID",
+          "opponent": "Brand",
+          "win": false,
+          "kda": "18/14/16",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1643403056",
+          "timestamp": 1796933990093,
+          "champion": "Kennen",
+          "lane": "MID",
+          "opponent": "Galio",
+          "win": true,
+          "kda": "3/5/6",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1643390808",
+          "timestamp": 1796931302526,
+          "champion": "Vi",
+          "lane": "TOP",
+          "opponent": "Jax",
+          "win": true,
+          "kda": "12/5/11",
+          "queue_id": 440
+        },
         {
           "match_id": "LA2_1642937779",
           "timestamp": 1796775921849,
@@ -316,76 +393,6 @@
           "win": true,
           "kda": "10/2/2",
           "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1641951673",
-          "timestamp": 1796441922110,
-          "champion": "Irelia",
-          "lane": "MID",
-          "opponent": "Xerath",
-          "win": true,
-          "kda": "19/5/4",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1641942176",
-          "timestamp": 1796439473952,
-          "champion": "Locke",
-          "lane": "MID",
-          "opponent": "Akali",
-          "win": true,
-          "kda": "10/2/4",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1641816761",
-          "timestamp": 1796403369537,
-          "champion": "Orianna",
-          "lane": "MID",
-          "opponent": "TwistedFate",
-          "win": false,
-          "kda": "4/3/3",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1641810927",
-          "timestamp": 1796401291956,
-          "champion": "Galio",
-          "lane": "MID",
-          "opponent": "Akali",
-          "win": false,
-          "kda": "5/9/5",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1641810322",
-          "timestamp": 1796398736837,
-          "champion": "Janna",
-          "lane": "SUPP",
-          "opponent": "Alistar",
-          "win": false,
-          "kda": "3/8/15",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1641578552",
-          "timestamp": 1796308664190,
-          "champion": "Ezreal",
-          "lane": "MID",
-          "opponent": "Akshan",
-          "win": true,
-          "kda": "5/3/14",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1641579040",
-          "timestamp": 1796306779165,
-          "champion": "Aphelios",
-          "lane": "ADC",
-          "opponent": "Kaisa",
-          "win": true,
-          "kda": "19/5/8",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -447,8 +454,8 @@
         "Fizz": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 1,
+              "games": 3,
+              "wins": 2,
               "kills": 36,
               "deaths": 12,
               "assists": 22,
@@ -458,6 +465,10 @@
                   "wins": 0
                 },
                 "Sion": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Aurora": {
                   "games": 1,
                   "wins": 1
                 }
@@ -517,6 +528,19 @@
               "assists": 14,
               "matchups": {
                 "Ekko": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            },
+            "TOP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 19,
+              "deaths": 12,
+              "assists": 7,
+              "matchups": {
+                "Anivia": {
                   "games": 1,
                   "wins": 0
                 }
@@ -629,13 +653,17 @@
         "Yasuo": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 14,
-              "deaths": 4,
-              "assists": 9,
+              "games": 2,
+              "wins": 2,
+              "kills": 27,
+              "deaths": 9,
+              "assists": 21,
               "matchups": {
                 "Sylas": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Ezreal": {
                   "games": 1,
                   "wins": 1
                 }
@@ -816,6 +844,74 @@
                 "Fizz": {
                   "games": 1,
                   "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Annie": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 6,
+              "deaths": 10,
+              "assists": 16,
+              "matchups": {
+                "Ahri": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Akshan": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 18,
+              "deaths": 14,
+              "assists": 16,
+              "matchups": {
+                "Brand": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Kennen": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 3,
+              "deaths": 5,
+              "assists": 6,
+              "matchups": {
+                "Galio": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Vi": {
+          "lanes": {
+            "TOP": {
+              "games": 1,
+              "wins": 1,
+              "kills": 12,
+              "deaths": 5,
+              "assists": 11,
+              "matchups": {
+                "Jax": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
