@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 01:23 UTC",
+  "updated_at": "2026-12-11 17:09 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -130,7 +130,8 @@
     "Nanashi#cert:LA2_1643425407",
     "Nanashi#cert:LA2_1643409558",
     "Nanashi#cert:LA2_1643403056",
-    "Nanashi#cert:LA2_1643390808"
+    "Nanashi#cert:LA2_1643390808",
+    "ICE MELT#las:LA2_1643613076"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -925,11 +926,21 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 61,
+        "lp": 48,
         "wins": 15,
-        "losses": 10
+        "losses": 11
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1643613076",
+          "timestamp": 1797007757850,
+          "champion": "Ryze",
+          "lane": "TOP",
+          "opponent": "Gnar",
+          "win": false,
+          "kda": "4/8/2",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1643113820",
           "timestamp": 1796839067898,
@@ -1168,16 +1179,6 @@
           "opponent": "Sion",
           "win": false,
           "kda": "17/9/9",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614517077",
-          "timestamp": 1785862009747,
-          "champion": "Ryze",
-          "lane": "MID",
-          "opponent": "Yone",
-          "win": true,
-          "kda": "8/3/10",
           "queue_id": 420
         }
       ],
@@ -1447,6 +1448,19 @@
                 "Yone": {
                   "games": 1,
                   "wins": 1
+                }
+              }
+            },
+            "TOP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 4,
+              "deaths": 8,
+              "assists": 2,
+              "matchups": {
+                "Gnar": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
