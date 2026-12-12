@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 17:09 UTC",
+  "updated_at": "2026-12-12 08:50 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -131,7 +131,12 @@
     "Nanashi#cert:LA2_1643409558",
     "Nanashi#cert:LA2_1643403056",
     "Nanashi#cert:LA2_1643390808",
-    "ICE MELT#las:LA2_1643613076"
+    "ICE MELT#las:LA2_1643613076",
+    "Nanashi#cert:LA2_1643658734",
+    "Nanashi#cert:LA2_1643655134",
+    "Nanashi#cert:LA2_1643632803",
+    "Nanashi#cert:LA2_1643629385",
+    "Nanashi#cert:LA2_1643624282"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -140,11 +145,61 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 390,
-        "wins": 174,
-        "losses": 164
+        "lp": 373,
+        "wins": 175,
+        "losses": 166
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1643658734",
+          "timestamp": 1797024669633,
+          "champion": "Leblanc",
+          "lane": "MID",
+          "opponent": "Taliyah",
+          "win": false,
+          "kda": "5/6/2",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1643655134",
+          "timestamp": 1797022643037,
+          "champion": "Orianna",
+          "lane": "MID",
+          "opponent": "Akali",
+          "win": false,
+          "kda": "6/3/0",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1643632803",
+          "timestamp": 1797017111301,
+          "champion": "Orianna",
+          "lane": "MID",
+          "opponent": "Lux",
+          "win": true,
+          "kda": "13/1/9",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1643629385",
+          "timestamp": 1797015255202,
+          "champion": "Camille",
+          "lane": "TOP",
+          "opponent": "Kayle",
+          "win": false,
+          "kda": "10/5/1",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1643624282",
+          "timestamp": 1797012905189,
+          "champion": "Vladimir",
+          "lane": "MID",
+          "opponent": "Gwen",
+          "win": false,
+          "kda": "6/4/4",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1643451061",
           "timestamp": 1796946671946,
@@ -344,56 +399,6 @@
           "win": true,
           "kda": "10/1/10",
           "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1642103274",
-          "timestamp": 1796509562256,
-          "champion": "Katarina",
-          "lane": "MID",
-          "opponent": "Veigar",
-          "win": true,
-          "kda": "15/9/11",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1642095102",
-          "timestamp": 1796506413073,
-          "champion": "Malphite",
-          "lane": "TOP",
-          "opponent": "Vayne",
-          "win": false,
-          "kda": "10/5/3",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1642080838",
-          "timestamp": 1796504078558,
-          "champion": "Yasuo",
-          "lane": "MID",
-          "opponent": "Sylas",
-          "win": true,
-          "kda": "14/4/9",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1641972940",
-          "timestamp": 1796446343837,
-          "champion": "Karthus",
-          "lane": "MID",
-          "opponent": "Orianna",
-          "win": false,
-          "kda": "6/7/0",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1641964865",
-          "timestamp": 1796443884382,
-          "champion": "Kayle",
-          "lane": "TOP",
-          "opponent": "Gwen",
-          "win": true,
-          "kda": "10/2/2",
-          "queue_id": 710
         }
       ],
       "champions": {
@@ -417,11 +422,11 @@
         "Orianna": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 1,
-              "kills": 17,
-              "deaths": 7,
-              "assists": 13,
+              "games": 4,
+              "wins": 2,
+              "kills": 36,
+              "deaths": 11,
+              "assists": 22,
               "matchups": {
                 "Ekko": {
                   "games": 1,
@@ -430,6 +435,14 @@
                 "TwistedFate": {
                   "games": 1,
                   "wins": 0
+                },
+                "Akali": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Lux": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -480,17 +493,21 @@
         "Leblanc": {
           "lanes": {
             "MID": {
-              "games": 2,
+              "games": 3,
               "wins": 1,
-              "kills": 26,
-              "deaths": 11,
-              "assists": 15,
+              "kills": 31,
+              "deaths": 17,
+              "assists": 17,
               "matchups": {
                 "Ziggs": {
                   "games": 1,
                   "wins": 1
                 },
                 "Orianna": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Taliyah": {
                   "games": 1,
                   "wins": 0
                 }
@@ -913,6 +930,40 @@
                 "Jax": {
                   "games": 1,
                   "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Camille": {
+          "lanes": {
+            "TOP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 10,
+              "deaths": 5,
+              "assists": 1,
+              "matchups": {
+                "Kayle": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Vladimir": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 6,
+              "deaths": 4,
+              "assists": 4,
+              "matchups": {
+                "Gwen": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
