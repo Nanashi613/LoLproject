@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 08:50 UTC",
+  "updated_at": "2026-12-13 01:03 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -136,7 +136,13 @@
     "Nanashi#cert:LA2_1643655134",
     "Nanashi#cert:LA2_1643632803",
     "Nanashi#cert:LA2_1643629385",
-    "Nanashi#cert:LA2_1643624282"
+    "Nanashi#cert:LA2_1643624282",
+    "Nanashi#cert:LA2_1643932974",
+    "Nanashi#cert:LA2_1643931309",
+    "Nanashi#cert:LA2_1643916487",
+    "Nanashi#cert:LA2_1643903382",
+    "ICE MELT#las:LA2_1643857429",
+    "ICE MELT#las:LA2_1643850979"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -145,11 +151,51 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 373,
+        "lp": 354,
         "wins": 175,
-        "losses": 166
+        "losses": 167
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1643932974",
+          "timestamp": 1797115505530,
+          "champion": "Kayle",
+          "lane": "TOP",
+          "opponent": "Ornn",
+          "win": false,
+          "kda": "2/6/4",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1643931309",
+          "timestamp": 1797113009601,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Taliyah",
+          "win": false,
+          "kda": "2/4/3",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1643916487",
+          "timestamp": 1797111064113,
+          "champion": "Ambessa",
+          "lane": "MID",
+          "opponent": "Galio",
+          "win": false,
+          "kda": "9/3/8",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1643903382",
+          "timestamp": 1797108136048,
+          "champion": "Zed",
+          "lane": "MID",
+          "opponent": "Hwei",
+          "win": true,
+          "kda": "10/3/8",
+          "queue_id": 710
+        },
         {
           "match_id": "LA2_1643658734",
           "timestamp": 1797024669633,
@@ -358,46 +404,6 @@
           "opponent": "Syndra",
           "win": false,
           "kda": "13/5/9",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1642348168",
-          "timestamp": 1796591961681,
-          "champion": "Leblanc",
-          "lane": "MID",
-          "opponent": "Orianna",
-          "win": false,
-          "kda": "4/5/3",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1642330766",
-          "timestamp": 1796589615693,
-          "champion": "Jayce",
-          "lane": "MID",
-          "opponent": "Orianna",
-          "win": false,
-          "kda": "2/7/5",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1642309982",
-          "timestamp": 1796584624305,
-          "champion": "Vayne",
-          "lane": "MID",
-          "opponent": "Galio",
-          "win": false,
-          "kda": "4/5/2",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642117092",
-          "timestamp": 1796511782154,
-          "champion": "Jayce",
-          "lane": "MID",
-          "opponent": "Lissandra",
-          "win": true,
-          "kda": "10/1/10",
           "queue_id": 710
         }
       ],
@@ -709,15 +715,19 @@
         "Kayle": {
           "lanes": {
             "TOP": {
-              "games": 1,
+              "games": 2,
               "wins": 1,
-              "kills": 10,
-              "deaths": 2,
-              "assists": 2,
+              "kills": 12,
+              "deaths": 8,
+              "assists": 6,
               "matchups": {
                 "Gwen": {
                   "games": 1,
                   "wins": 1
+                },
+                "Ornn": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -968,6 +978,57 @@
               }
             }
           }
+        },
+        "Ekko": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 2,
+              "deaths": 4,
+              "assists": 3,
+              "matchups": {
+                "Taliyah": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Ambessa": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 9,
+              "deaths": 3,
+              "assists": 8,
+              "matchups": {
+                "Galio": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Zed": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 10,
+              "deaths": 3,
+              "assists": 8,
+              "matchups": {
+                "Hwei": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -976,12 +1037,32 @@
       "platform": "LA2",
       "rank": {
         "tier": "DIAMOND",
-        "rank": "IV",
-        "lp": 48,
-        "wins": 15,
+        "rank": "III",
+        "lp": 2,
+        "wins": 17,
         "losses": 11
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1643857429",
+          "timestamp": 1797094293727,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Twitch",
+          "win": true,
+          "kda": "30/2/10",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1643850979",
+          "timestamp": 1797091631542,
+          "champion": "Akali",
+          "lane": "MID",
+          "opponent": "Akshan",
+          "win": true,
+          "kda": "7/3/3",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1643613076",
           "timestamp": 1797007757850,
@@ -1211,26 +1292,6 @@
           "win": false,
           "kda": "5/6/14",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614528999",
-          "timestamp": 1785869544609,
-          "champion": "Camille",
-          "lane": "SUPP",
-          "opponent": "Zilean",
-          "win": true,
-          "kda": "2/6/16",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614522152",
-          "timestamp": 1785865520813,
-          "champion": "Locke",
-          "lane": "TOP",
-          "opponent": "Sion",
-          "win": false,
-          "kda": "17/9/9",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -1254,11 +1315,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 4,
-              "wins": 3,
-              "kills": 53,
-              "deaths": 29,
-              "assists": 38,
+              "games": 5,
+              "wins": 4,
+              "kills": 83,
+              "deaths": 31,
+              "assists": 48,
               "matchups": {
                 "Orianna": {
                   "games": 1,
@@ -1275,6 +1336,10 @@
                 "Katarina": {
                   "games": 1,
                   "wins": 1
+                },
+                "Twitch": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -1283,13 +1348,17 @@
         "Akali": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 18,
-              "deaths": 5,
-              "assists": 10,
+              "games": 2,
+              "wins": 2,
+              "kills": 25,
+              "deaths": 8,
+              "assists": 13,
               "matchups": {
                 "Katarina": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Akshan": {
                   "games": 1,
                   "wins": 1
                 }
