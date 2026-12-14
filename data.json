@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 14:32 UTC",
+  "updated_at": "2026-12-14 05:19 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -142,7 +142,13 @@
     "Nanashi#cert:LA2_1643916487",
     "Nanashi#cert:LA2_1643903382",
     "ICE MELT#las:LA2_1643857429",
-    "ICE MELT#las:LA2_1643850979"
+    "ICE MELT#las:LA2_1643850979",
+    "Nanashi#cert:LA2_1644330509",
+    "Nanashi#cert:LA2_1644316003",
+    "Nanashi#cert:LA2_1644298147",
+    "Nanashi#cert:LA2_1644278740",
+    "Nanashi#cert:LA2_1644262172",
+    "Nanashi#cert:LA2_1644244369"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -156,6 +162,66 @@
         "losses": 167
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1644330509",
+          "timestamp": 1797221515261,
+          "champion": "Yasuo",
+          "lane": "MID",
+          "opponent": "TwistedFate",
+          "win": true,
+          "kda": "11/4/3",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1644316003",
+          "timestamp": 1797219037734,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Orianna",
+          "win": true,
+          "kda": "3/6/6",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1644298147",
+          "timestamp": 1797216209677,
+          "champion": "Veigar",
+          "lane": "MID",
+          "opponent": "Galio",
+          "win": true,
+          "kda": "7/2/7",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1644278740",
+          "timestamp": 1797213903730,
+          "champion": "Yasuo",
+          "lane": "MID",
+          "opponent": "Ahri",
+          "win": true,
+          "kda": "8/0/6",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1644262172",
+          "timestamp": 1797210865086,
+          "champion": "Ezreal",
+          "lane": "MID",
+          "opponent": "Lissandra",
+          "win": false,
+          "kda": "4/6/6",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1644244369",
+          "timestamp": 1797207864647,
+          "champion": "Yone",
+          "lane": "MID",
+          "opponent": "Azir",
+          "win": true,
+          "kda": "12/2/8",
+          "queue_id": 710
+        },
         {
           "match_id": "LA2_1643932974",
           "timestamp": 1797115505530,
@@ -345,66 +411,6 @@
           "win": true,
           "kda": "13/4/10",
           "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1642616857",
-          "timestamp": 1796683930794,
-          "champion": "Azir",
-          "lane": "TOP",
-          "opponent": "Vayne",
-          "win": false,
-          "kda": "9/6/8",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1642430045",
-          "timestamp": 1796610375244,
-          "champion": "Fizz",
-          "lane": "MID",
-          "opponent": "Galio",
-          "win": false,
-          "kda": "13/6/9",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1642402963",
-          "timestamp": 1796605419814,
-          "champion": "Leblanc",
-          "lane": "MID",
-          "opponent": "Ziggs",
-          "win": true,
-          "kda": "22/6/12",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1642390293",
-          "timestamp": 1796601722954,
-          "champion": "Taliyah",
-          "lane": "MID",
-          "opponent": "Ahri",
-          "win": true,
-          "kda": "5/3/14",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1642372201",
-          "timestamp": 1796599506245,
-          "champion": "Tryndamere",
-          "lane": "MID",
-          "opponent": "Ekko",
-          "win": false,
-          "kda": "9/13/14",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1642352834",
-          "timestamp": 1796594830704,
-          "champion": "Lucian",
-          "lane": "MID",
-          "opponent": "Syndra",
-          "win": false,
-          "kda": "13/5/9",
-          "queue_id": 710
         }
       ],
       "champions": {
@@ -677,17 +683,25 @@
         "Yasuo": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 2,
-              "kills": 27,
-              "deaths": 9,
-              "assists": 21,
+              "games": 4,
+              "wins": 4,
+              "kills": 46,
+              "deaths": 13,
+              "assists": 30,
               "matchups": {
                 "Sylas": {
                   "games": 1,
                   "wins": 1
                 },
                 "Ezreal": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "TwistedFate": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Ahri": {
                   "games": 1,
                   "wins": 1
                 }
@@ -804,11 +818,11 @@
         "Ezreal": {
           "lanes": {
             "MID": {
-              "games": 3,
+              "games": 4,
               "wins": 3,
-              "kills": 11,
-              "deaths": 18,
-              "assists": 39,
+              "kills": 15,
+              "deaths": 24,
+              "assists": 45,
               "matchups": {
                 "Akshan": {
                   "games": 1,
@@ -821,6 +835,10 @@
                 "Leblanc": {
                   "games": 1,
                   "wins": 1
+                },
+                "Lissandra": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -982,15 +1000,19 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 0,
-              "kills": 2,
-              "deaths": 4,
-              "assists": 3,
+              "games": 2,
+              "wins": 1,
+              "kills": 5,
+              "deaths": 10,
+              "assists": 9,
               "matchups": {
                 "Taliyah": {
                   "games": 1,
                   "wins": 0
+                },
+                "Orianna": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -1023,6 +1045,40 @@
               "assists": 8,
               "matchups": {
                 "Hwei": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Veigar": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 7,
+              "deaths": 2,
+              "assists": 7,
+              "matchups": {
+                "Galio": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Yone": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 12,
+              "deaths": 2,
+              "assists": 8,
+              "matchups": {
+                "Azir": {
                   "games": 1,
                   "wins": 1
                 }
