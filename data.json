@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 05:19 UTC",
+  "updated_at": "2026-12-14 23:04 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -148,7 +148,10 @@
     "Nanashi#cert:LA2_1644298147",
     "Nanashi#cert:LA2_1644278740",
     "Nanashi#cert:LA2_1644262172",
-    "Nanashi#cert:LA2_1644244369"
+    "Nanashi#cert:LA2_1644244369",
+    "Nanashi#cert:LA2_1644368318",
+    "Nanashi#cert:LA2_1644357961",
+    "Nanashi#cert:LA2_1644350743"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -162,6 +165,36 @@
         "losses": 167
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1644368318",
+          "timestamp": 1797231587320,
+          "champion": "Veigar",
+          "lane": "MID",
+          "opponent": "Ahri",
+          "win": true,
+          "kda": "10/4/7",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1644357961",
+          "timestamp": 1797228059195,
+          "champion": "Fizz",
+          "lane": "MID",
+          "opponent": "Zaahen",
+          "win": true,
+          "kda": "13/1/5",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1644350743",
+          "timestamp": 1797226217869,
+          "champion": "Aurora",
+          "lane": "MID",
+          "opponent": "Galio",
+          "win": true,
+          "kda": "3/6/15",
+          "queue_id": 710
+        },
         {
           "match_id": "LA2_1644330509",
           "timestamp": 1797221515261,
@@ -381,36 +414,6 @@
           "win": true,
           "kda": "12/5/11",
           "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1642937779",
-          "timestamp": 1796775921849,
-          "champion": "Vayne",
-          "lane": "TOP",
-          "opponent": "Zaahen",
-          "win": true,
-          "kda": "13/13/16",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1642638785",
-          "timestamp": 1796688192672,
-          "champion": "Riven",
-          "lane": "MID",
-          "opponent": "Gangplank",
-          "win": false,
-          "kda": "17/14/4",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1642629971",
-          "timestamp": 1796685971060,
-          "champion": "Orianna",
-          "lane": "MID",
-          "opponent": "Ekko",
-          "win": true,
-          "kda": "13/4/10",
-          "queue_id": 440
         }
       ],
       "champions": {
@@ -480,11 +483,11 @@
         "Fizz": {
           "lanes": {
             "MID": {
-              "games": 3,
-              "wins": 2,
-              "kills": 36,
-              "deaths": 12,
-              "assists": 22,
+              "games": 4,
+              "wins": 3,
+              "kills": 49,
+              "deaths": 13,
+              "assists": 27,
               "matchups": {
                 "Galio": {
                   "games": 1,
@@ -495,6 +498,10 @@
                   "wins": 1
                 },
                 "Aurora": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Zaahen": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1055,13 +1062,17 @@
         "Veigar": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 7,
-              "deaths": 2,
-              "assists": 7,
+              "games": 2,
+              "wins": 2,
+              "kills": 17,
+              "deaths": 6,
+              "assists": 14,
               "matchups": {
                 "Galio": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Ahri": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1079,6 +1090,23 @@
               "assists": 8,
               "matchups": {
                 "Azir": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Aurora": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 3,
+              "deaths": 6,
+              "assists": 15,
+              "matchups": {
+                "Galio": {
                   "games": 1,
                   "wins": 1
                 }
