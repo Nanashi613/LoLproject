@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 16:52 UTC",
+  "updated_at": "2026-12-16 07:56 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -151,7 +151,13 @@
     "Nanashi#cert:LA2_1644244369",
     "Nanashi#cert:LA2_1644368318",
     "Nanashi#cert:LA2_1644357961",
-    "Nanashi#cert:LA2_1644350743"
+    "Nanashi#cert:LA2_1644350743",
+    "Nanashi#cert:LA2_1644702865",
+    "Nanashi#cert:LA2_1644695441",
+    "Nanashi#cert:LA2_1644690225",
+    "Rain雨#71st:LA2_1644702865",
+    "Rain雨#71st:LA2_1644695441",
+    "Rain雨#71st:LA2_1644690225"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -165,6 +171,36 @@
         "losses": 167
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1644702865",
+          "timestamp": 1797373502896,
+          "champion": "Qiyana",
+          "lane": "MID",
+          "opponent": "Yone",
+          "win": false,
+          "kda": "23/8/6",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1644695441",
+          "timestamp": 1797370970016,
+          "champion": "Azir",
+          "lane": "MID",
+          "opponent": "Sylas",
+          "win": false,
+          "kda": "9/9/7",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1644690225",
+          "timestamp": 1797368650971,
+          "champion": "Riven",
+          "lane": "MID",
+          "opponent": "Aurora",
+          "win": false,
+          "kda": "5/10/6",
+          "queue_id": 440
+        },
         {
           "match_id": "LA2_1644368318",
           "timestamp": 1797231587320,
@@ -384,49 +420,23 @@
           "win": true,
           "kda": "13/5/12",
           "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1643409558",
-          "timestamp": 1796937869478,
-          "champion": "Akshan",
-          "lane": "MID",
-          "opponent": "Brand",
-          "win": false,
-          "kda": "18/14/16",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1643403056",
-          "timestamp": 1796933990093,
-          "champion": "Kennen",
-          "lane": "MID",
-          "opponent": "Galio",
-          "win": true,
-          "kda": "3/5/6",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1643390808",
-          "timestamp": 1796931302526,
-          "champion": "Vi",
-          "lane": "TOP",
-          "opponent": "Jax",
-          "win": true,
-          "kda": "12/5/11",
-          "queue_id": 440
         }
       ],
       "champions": {
         "Riven": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 0,
-              "kills": 17,
-              "deaths": 14,
-              "assists": 4,
+              "kills": 22,
+              "deaths": 24,
+              "assists": 10,
               "matchups": {
                 "Gangplank": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Aurora": {
                   "games": 1,
                   "wins": 0
                 }
@@ -473,6 +483,19 @@
               "assists": 8,
               "matchups": {
                 "Vayne": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            },
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 9,
+              "deaths": 9,
+              "assists": 7,
+              "matchups": {
+                "Sylas": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1109,6 +1132,23 @@
                 "Galio": {
                   "games": 1,
                   "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Qiyana": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 23,
+              "deaths": 8,
+              "assists": 6,
+              "matchups": {
+                "Yone": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -1765,6 +1805,36 @@
       },
       "recent_matches": [
         {
+          "match_id": "LA2_1644702865",
+          "timestamp": 1797373502896,
+          "champion": "Leona",
+          "lane": "SUPP",
+          "opponent": "Velkoz",
+          "win": false,
+          "kda": "1/10/15",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1644695441",
+          "timestamp": 1797370970016,
+          "champion": "Pantheon",
+          "lane": "SUPP",
+          "opponent": "Zyra",
+          "win": false,
+          "kda": "6/14/9",
+          "queue_id": 440
+        },
+        {
+          "match_id": "LA2_1644690225",
+          "timestamp": 1797368650971,
+          "champion": "Blitzcrank",
+          "lane": "SUPP",
+          "opponent": "Nami",
+          "win": false,
+          "kda": "0/13/13",
+          "queue_id": 440
+        },
+        {
           "match_id": "LA2_1641861504",
           "timestamp": 1796418960211,
           "champion": "Nidalee",
@@ -1982,36 +2052,6 @@
           "opponent": "Vladimir",
           "win": true,
           "kda": "17/5/8",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1640950307",
-          "timestamp": 1796057503426,
-          "champion": "Camille",
-          "lane": "TOP",
-          "opponent": "Cassiopeia",
-          "win": true,
-          "kda": "8/8/5",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1640890680",
-          "timestamp": 1796011825035,
-          "champion": "Jayce",
-          "lane": "MID",
-          "opponent": "Annie",
-          "win": true,
-          "kda": "13/8/13",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1640878942",
-          "timestamp": 1796009396165,
-          "champion": "Locke",
-          "lane": "MID",
-          "opponent": "Jayce",
-          "win": true,
-          "kda": "18/9/11",
           "queue_id": 440
         }
       ],
@@ -2482,6 +2522,57 @@
                 "Yasuo": {
                   "games": 1,
                   "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Leona": {
+          "lanes": {
+            "SUPP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 1,
+              "deaths": 10,
+              "assists": 15,
+              "matchups": {
+                "Velkoz": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Pantheon": {
+          "lanes": {
+            "SUPP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 6,
+              "deaths": 14,
+              "assists": 9,
+              "matchups": {
+                "Zyra": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Blitzcrank": {
+          "lanes": {
+            "SUPP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 0,
+              "deaths": 13,
+              "assists": 13,
+              "matchups": {
+                "Nami": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
