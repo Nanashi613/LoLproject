@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 19:19 UTC",
+  "updated_at": "2026-12-17 22:56 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -158,7 +158,11 @@
     "Rain雨#71st:LA2_1644702865",
     "Rain雨#71st:LA2_1644695441",
     "Rain雨#71st:LA2_1644690225",
-    "Nanashi#cert:LA2_1645139586"
+    "Nanashi#cert:LA2_1645139586",
+    "Nanashi#cert:LA2_1645168698",
+    "Nanashi#cert:LA2_1645159782",
+    "Nanashi#cert:LA2_1645157141",
+    "Nanashi#cert:LA2_1645146779"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -167,11 +171,51 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 335,
-        "wins": 175,
-        "losses": 168
+        "lp": 379,
+        "wins": 178,
+        "losses": 169
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1645168698",
+          "timestamp": 1797542495997,
+          "champion": "Locke",
+          "lane": "MID",
+          "opponent": "Sylas",
+          "win": true,
+          "kda": "16/9/13",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645159782",
+          "timestamp": 1797539725514,
+          "champion": "Jayce",
+          "lane": "MID",
+          "opponent": "Anivia",
+          "win": true,
+          "kda": "5/5/10",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645157141",
+          "timestamp": 1797537593758,
+          "champion": "Vi",
+          "lane": "MID",
+          "opponent": "Malzahar",
+          "win": true,
+          "kda": "10/3/3",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645146779",
+          "timestamp": 1797535523057,
+          "champion": "Zed",
+          "lane": "MID",
+          "opponent": "Anivia",
+          "win": false,
+          "kda": "9/7/6",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1645139586",
           "timestamp": 1797533117352,
@@ -381,46 +425,6 @@
           "win": false,
           "kda": "10/5/1",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1643624282",
-          "timestamp": 1797012905189,
-          "champion": "Vladimir",
-          "lane": "MID",
-          "opponent": "Gwen",
-          "win": false,
-          "kda": "6/4/4",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1643451061",
-          "timestamp": 1796946671946,
-          "champion": "Annie",
-          "lane": "MID",
-          "opponent": "Ahri",
-          "win": false,
-          "kda": "6/10/16",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1643450031",
-          "timestamp": 1796944062235,
-          "champion": "Fizz",
-          "lane": "MID",
-          "opponent": "Aurora",
-          "win": true,
-          "kda": "0/0/0",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1643434118",
-          "timestamp": 1796943281778,
-          "champion": "Tryndamere",
-          "lane": "TOP",
-          "opponent": "Anivia",
-          "win": false,
-          "kda": "19/12/7",
-          "queue_id": 440
         }
       ],
       "champions": {
@@ -633,17 +637,21 @@
         "Jayce": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 1,
-              "kills": 12,
-              "deaths": 8,
-              "assists": 15,
+              "games": 3,
+              "wins": 2,
+              "kills": 17,
+              "deaths": 13,
+              "assists": 25,
               "matchups": {
                 "Orianna": {
                   "games": 1,
                   "wins": 0
                 },
                 "Lissandra": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Anivia": {
                   "games": 1,
                   "wins": 1
                 }
@@ -802,13 +810,17 @@
         "Locke": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 10,
-              "deaths": 2,
-              "assists": 4,
+              "games": 2,
+              "wins": 2,
+              "kills": 26,
+              "deaths": 11,
+              "assists": 17,
               "matchups": {
                 "Akali": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Sylas": {
                   "games": 1,
                   "wins": 1
                 }
@@ -995,6 +1007,19 @@
                   "wins": 1
                 }
               }
+            },
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 10,
+              "deaths": 3,
+              "assists": 3,
+              "matchups": {
+                "Malzahar": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
             }
           }
         },
@@ -1073,15 +1098,19 @@
         "Zed": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 1,
-              "kills": 10,
-              "deaths": 3,
-              "assists": 8,
+              "kills": 19,
+              "deaths": 10,
+              "assists": 14,
               "matchups": {
                 "Hwei": {
                   "games": 1,
                   "wins": 1
+                },
+                "Anivia": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
