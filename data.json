@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 20:03 UTC",
+  "updated_at": "2026-12-18 23:45 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -169,7 +169,10 @@
     "Nanashi#cert:LA2_1645371471",
     "Nanashi#cert:LA2_1645361843",
     "Nanashi#cert:LA2_1645361008",
-    "Nanashi#cert:LA2_1645354253"
+    "Nanashi#cert:LA2_1645354253",
+    "Nanashi#cert:LA2_1645405547",
+    "Nanashi#cert:LA2_1645396521",
+    "Nanashi#cert:LA2_1645386738"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -178,11 +181,41 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 385,
-        "wins": 181,
+        "lp": 448,
+        "wins": 184,
         "losses": 172
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1645405547",
+          "timestamp": 1797629576006,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Yasuo",
+          "win": true,
+          "kda": "3/5/7",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645396521",
+          "timestamp": 1797627060860,
+          "champion": "Locke",
+          "lane": "MID",
+          "opponent": "Leblanc",
+          "win": true,
+          "kda": "17/9/11",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645386738",
+          "timestamp": 1797624209482,
+          "champion": "Veigar",
+          "lane": "MID",
+          "opponent": "Ahri",
+          "win": true,
+          "kda": "7/7/14",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1645387059",
           "timestamp": 1797621992364,
@@ -402,36 +435,6 @@
           "win": true,
           "kda": "8/0/6",
           "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1644262172",
-          "timestamp": 1797210865086,
-          "champion": "Ezreal",
-          "lane": "MID",
-          "opponent": "Lissandra",
-          "win": false,
-          "kda": "4/6/6",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1644244369",
-          "timestamp": 1797207864647,
-          "champion": "Yone",
-          "lane": "MID",
-          "opponent": "Azir",
-          "win": true,
-          "kda": "12/2/8",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1643932974",
-          "timestamp": 1797115505530,
-          "champion": "Kayle",
-          "lane": "TOP",
-          "opponent": "Ornn",
-          "win": false,
-          "kda": "2/6/4",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -834,17 +837,21 @@
         "Locke": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 2,
-              "kills": 26,
-              "deaths": 11,
-              "assists": 17,
+              "games": 3,
+              "wins": 3,
+              "kills": 43,
+              "deaths": 20,
+              "assists": 28,
               "matchups": {
                 "Akali": {
                   "games": 1,
                   "wins": 1
                 },
                 "Sylas": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Leblanc": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1084,17 +1091,21 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 1,
-              "kills": 5,
-              "deaths": 10,
-              "assists": 9,
+              "games": 3,
+              "wins": 2,
+              "kills": 8,
+              "deaths": 15,
+              "assists": 16,
               "matchups": {
                 "Taliyah": {
                   "games": 1,
                   "wins": 0
                 },
                 "Orianna": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Yasuo": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1143,19 +1154,19 @@
         "Veigar": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 2,
-              "kills": 17,
-              "deaths": 6,
-              "assists": 14,
+              "games": 3,
+              "wins": 3,
+              "kills": 24,
+              "deaths": 13,
+              "assists": 28,
               "matchups": {
                 "Galio": {
                   "games": 1,
                   "wins": 1
                 },
                 "Ahri": {
-                  "games": 1,
-                  "wins": 1
+                  "games": 2,
+                  "wins": 2
                 }
               }
             }
