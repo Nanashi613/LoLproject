@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 15:20 UTC",
+  "updated_at": "2026-12-18 20:03 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -162,7 +162,14 @@
     "Nanashi#cert:LA2_1645168698",
     "Nanashi#cert:LA2_1645159782",
     "Nanashi#cert:LA2_1645157141",
-    "Nanashi#cert:LA2_1645146779"
+    "Nanashi#cert:LA2_1645146779",
+    "Nanashi#cert:LA2_1645387059",
+    "Nanashi#cert:LA2_1645375762",
+    "Nanashi#cert:LA2_1645369825",
+    "Nanashi#cert:LA2_1645371471",
+    "Nanashi#cert:LA2_1645361843",
+    "Nanashi#cert:LA2_1645361008",
+    "Nanashi#cert:LA2_1645354253"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -171,11 +178,81 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 379,
-        "wins": 178,
-        "losses": 169
+        "lp": 385,
+        "wins": 181,
+        "losses": 172
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1645387059",
+          "timestamp": 1797621992364,
+          "champion": "Olaf",
+          "lane": "TOP",
+          "opponent": "Singed",
+          "win": false,
+          "kda": "5/2/1",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645375762",
+          "timestamp": 1797620304043,
+          "champion": "Yasuo",
+          "lane": "MID",
+          "opponent": "Viktor",
+          "win": true,
+          "kda": "4/4/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645369825",
+          "timestamp": 1797618001758,
+          "champion": "Aatrox",
+          "lane": "TOP",
+          "opponent": "DrMundo",
+          "win": true,
+          "kda": "10/5/4",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645371471",
+          "timestamp": 1797616041528,
+          "champion": "Illaoi",
+          "lane": "MID",
+          "opponent": "Chogath",
+          "win": true,
+          "kda": "0/0/0",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645361843",
+          "timestamp": 1797615326533,
+          "champion": "Ryze",
+          "lane": "MID",
+          "opponent": "Zed",
+          "win": true,
+          "kda": "7/6/18",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645361008",
+          "timestamp": 1797613207802,
+          "champion": "Taliyah",
+          "lane": "JUNGLE",
+          "opponent": "Gragas",
+          "win": false,
+          "kda": "6/10/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645354253",
+          "timestamp": 1797609005815,
+          "champion": "Fiora",
+          "lane": "TOP",
+          "opponent": "Kled",
+          "win": false,
+          "kda": "14/7/4",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1645168698",
           "timestamp": 1797542495997,
@@ -355,76 +432,6 @@
           "win": false,
           "kda": "2/6/4",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1643931309",
-          "timestamp": 1797113009601,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Taliyah",
-          "win": false,
-          "kda": "2/4/3",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1643916487",
-          "timestamp": 1797111064113,
-          "champion": "Ambessa",
-          "lane": "MID",
-          "opponent": "Galio",
-          "win": false,
-          "kda": "9/3/8",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1643903382",
-          "timestamp": 1797108136048,
-          "champion": "Zed",
-          "lane": "MID",
-          "opponent": "Hwei",
-          "win": true,
-          "kda": "10/3/8",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1643658734",
-          "timestamp": 1797024669633,
-          "champion": "Leblanc",
-          "lane": "MID",
-          "opponent": "Taliyah",
-          "win": false,
-          "kda": "5/6/2",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1643655134",
-          "timestamp": 1797022643037,
-          "champion": "Orianna",
-          "lane": "MID",
-          "opponent": "Akali",
-          "win": false,
-          "kda": "6/3/0",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1643632803",
-          "timestamp": 1797017111301,
-          "champion": "Orianna",
-          "lane": "MID",
-          "opponent": "Lux",
-          "win": true,
-          "kda": "13/1/9",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1643629385",
-          "timestamp": 1797015255202,
-          "champion": "Camille",
-          "lane": "TOP",
-          "opponent": "Kayle",
-          "win": false,
-          "kda": "10/5/1",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -584,6 +591,19 @@
                   "wins": 0
                 }
               }
+            },
+            "JUNGLE": {
+              "games": 1,
+              "wins": 0,
+              "kills": 6,
+              "deaths": 10,
+              "assists": 6,
+              "matchups": {
+                "Gragas": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
             }
           }
         },
@@ -726,11 +746,11 @@
         "Yasuo": {
           "lanes": {
             "MID": {
-              "games": 4,
-              "wins": 4,
-              "kills": 46,
-              "deaths": 13,
-              "assists": 30,
+              "games": 5,
+              "wins": 5,
+              "kills": 50,
+              "deaths": 17,
+              "assists": 36,
               "matchups": {
                 "Sylas": {
                   "games": 1,
@@ -745,6 +765,10 @@
                   "wins": 1
                 },
                 "Ahri": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Viktor": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1181,6 +1205,91 @@
               "assists": 6,
               "matchups": {
                 "Yone": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Olaf": {
+          "lanes": {
+            "TOP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 5,
+              "deaths": 2,
+              "assists": 1,
+              "matchups": {
+                "Singed": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Aatrox": {
+          "lanes": {
+            "TOP": {
+              "games": 1,
+              "wins": 1,
+              "kills": 10,
+              "deaths": 5,
+              "assists": 4,
+              "matchups": {
+                "DrMundo": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Illaoi": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 0,
+              "deaths": 0,
+              "assists": 0,
+              "matchups": {
+                "Chogath": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Ryze": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 7,
+              "deaths": 6,
+              "assists": 18,
+              "matchups": {
+                "Zed": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Fiora": {
+          "lanes": {
+            "TOP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 14,
+              "deaths": 7,
+              "assists": 4,
+              "matchups": {
+                "Kled": {
                   "games": 1,
                   "wins": 0
                 }
