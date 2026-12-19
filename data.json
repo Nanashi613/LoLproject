@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 15:36 UTC",
+  "updated_at": "2026-12-19 19:19 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -179,7 +179,9 @@
     "Nanashi#cert:LA2_1645474688",
     "Rain雨#71st:LA2_1645466258",
     "Nanashi#cert:LA2_1645520258",
-    "ICE MELT#las:LA2_1645568370"
+    "ICE MELT#las:LA2_1645568370",
+    "ICE MELT#las:LA2_1645573776",
+    "ICE MELT#las:LA2_1645571293"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -1365,11 +1367,31 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 29,
+        "lp": 1,
         "wins": 18,
-        "losses": 11
+        "losses": 13
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1645573776",
+          "timestamp": 1797698812692,
+          "champion": "Ryze",
+          "lane": "MID",
+          "opponent": "Ekko",
+          "win": false,
+          "kda": "10/6/8",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645571293",
+          "timestamp": 1797696538473,
+          "champion": "Sylas",
+          "lane": "MID",
+          "opponent": "Ahri",
+          "win": false,
+          "kda": "11/8/3",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1645568370",
           "timestamp": 1797693938889,
@@ -1599,39 +1621,23 @@
           "win": false,
           "kda": "8/11/19",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614553869",
-          "timestamp": 1785875613343,
-          "champion": "Xerath",
-          "lane": "ADC",
-          "opponent": "Jhin",
-          "win": true,
-          "kda": "7/1/9",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614545756",
-          "timestamp": 1785873934926,
-          "champion": "Locke",
-          "lane": "ADC",
-          "opponent": "Smolder",
-          "win": false,
-          "kda": "11/7/0",
-          "queue_id": 420
         }
       ],
       "champions": {
         "Sylas": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 0,
-              "kills": 16,
-              "deaths": 5,
-              "assists": 1,
+              "kills": 27,
+              "deaths": 13,
+              "assists": 4,
               "matchups": {
                 "Akali": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Ahri": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1886,11 +1892,11 @@
         "Ryze": {
           "lanes": {
             "MID": {
-              "games": 2,
+              "games": 3,
               "wins": 2,
-              "kills": 19,
-              "deaths": 4,
-              "assists": 14,
+              "kills": 29,
+              "deaths": 10,
+              "assists": 22,
               "matchups": {
                 "Naafiri": {
                   "games": 1,
@@ -1899,6 +1905,10 @@
                 "Yone": {
                   "games": 1,
                   "wins": 1
+                },
+                "Ekko": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             },
