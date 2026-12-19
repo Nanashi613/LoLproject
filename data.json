@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 04:48 UTC",
+  "updated_at": "2026-12-19 10:35 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -177,7 +177,8 @@
     "Nanashi#cert:LA2_1645495618",
     "Nanashi#cert:LA2_1645483914",
     "Nanashi#cert:LA2_1645474688",
-    "Rain雨#71st:LA2_1645466258"
+    "Rain雨#71st:LA2_1645466258",
+    "Nanashi#cert:LA2_1645520258"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -186,11 +187,21 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 450,
-        "wins": 186,
+        "lp": 492,
+        "wins": 187,
         "losses": 174
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1645520258",
+          "timestamp": 1797657126140,
+          "champion": "Brand",
+          "lane": "SUPP",
+          "opponent": "Lulu",
+          "win": true,
+          "kda": "3/8/21",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1645506493",
           "timestamp": 1797654440559,
@@ -429,16 +440,6 @@
           "opponent": "Zaahen",
           "win": true,
           "kda": "13/1/5",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1644350743",
-          "timestamp": 1797226217869,
-          "champion": "Aurora",
-          "lane": "MID",
-          "opponent": "Galio",
-          "win": true,
-          "kda": "3/6/15",
           "queue_id": 710
         }
       ],
@@ -1333,6 +1334,23 @@
                 "Yone": {
                   "games": 1,
                   "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Brand": {
+          "lanes": {
+            "SUPP": {
+              "games": 1,
+              "wins": 1,
+              "kills": 3,
+              "deaths": 8,
+              "assists": 21,
+              "matchups": {
+                "Lulu": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
