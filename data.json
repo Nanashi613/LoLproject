@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 10:35 UTC",
+  "updated_at": "2026-12-19 15:36 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -178,7 +178,8 @@
     "Nanashi#cert:LA2_1645483914",
     "Nanashi#cert:LA2_1645474688",
     "Rain雨#71st:LA2_1645466258",
-    "Nanashi#cert:LA2_1645520258"
+    "Nanashi#cert:LA2_1645520258",
+    "ICE MELT#las:LA2_1645568370"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -1364,11 +1365,21 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 2,
-        "wins": 17,
+        "lp": 29,
+        "wins": 18,
         "losses": 11
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1645568370",
+          "timestamp": 1797693938889,
+          "champion": "Yone",
+          "lane": "MID",
+          "opponent": "Riven",
+          "win": true,
+          "kda": "17/4/4",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1643857429",
           "timestamp": 1797094293727,
@@ -1608,16 +1619,6 @@
           "win": false,
           "kda": "11/7/0",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614538657",
-          "timestamp": 1785871934251,
-          "champion": "Xerath",
-          "lane": "SUPP",
-          "opponent": "Zilean",
-          "win": false,
-          "kda": "5/6/14",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -1712,11 +1713,11 @@
         "Yone": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 1,
-              "kills": 22,
-              "deaths": 8,
-              "assists": 6,
+              "games": 3,
+              "wins": 2,
+              "kills": 39,
+              "deaths": 12,
+              "assists": 10,
               "matchups": {
                 "Kassadin": {
                   "games": 1,
@@ -1725,6 +1726,10 @@
                 "Vladimir": {
                   "games": 1,
                   "wins": 0
+                },
+                "Riven": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
