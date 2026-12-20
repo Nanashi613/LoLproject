@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 13:33 UTC",
+  "updated_at": "2026-12-20 17:56 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -181,7 +181,10 @@
     "Nanashi#cert:LA2_1645520258",
     "ICE MELT#las:LA2_1645568370",
     "ICE MELT#las:LA2_1645573776",
-    "ICE MELT#las:LA2_1645571293"
+    "ICE MELT#las:LA2_1645571293",
+    "ICE MELT#las:LA2_1645801220",
+    "ICE MELT#las:LA2_1645793660",
+    "ICE MELT#las:LA2_1645792293"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -1367,11 +1370,41 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 1,
-        "wins": 18,
-        "losses": 13
+        "lp": 38,
+        "wins": 20,
+        "losses": 14
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1645801220",
+          "timestamp": 1797783254047,
+          "champion": "Sylas",
+          "lane": "MID",
+          "opponent": "Akali",
+          "win": false,
+          "kda": "7/10/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645793660",
+          "timestamp": 1797781009774,
+          "champion": "Yasuo",
+          "lane": "MID",
+          "opponent": "Irelia",
+          "win": true,
+          "kda": "15/5/4",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1645792293",
+          "timestamp": 1797778367034,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Katarina",
+          "win": true,
+          "kda": "11/5/4",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1645573776",
           "timestamp": 1797698812692,
@@ -1591,50 +1624,20 @@
           "win": false,
           "kda": "1/3/2",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614637364",
-          "timestamp": 1785895020603,
-          "champion": "Ryze",
-          "lane": "MID",
-          "opponent": "Naafiri",
-          "win": true,
-          "kda": "11/1/4",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614623338",
-          "timestamp": 1785893045095,
-          "champion": "Yasuo",
-          "lane": "TOP",
-          "opponent": "Kennen",
-          "win": true,
-          "kda": "1/8/0",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1614559614",
-          "timestamp": 1785878747670,
-          "champion": "Camille",
-          "lane": "SUPP",
-          "opponent": "Ivern",
-          "win": false,
-          "kda": "8/11/19",
-          "queue_id": 420
         }
       ],
       "champions": {
         "Sylas": {
           "lanes": {
             "MID": {
-              "games": 2,
+              "games": 3,
               "wins": 0,
-              "kills": 27,
-              "deaths": 13,
-              "assists": 4,
+              "kills": 34,
+              "deaths": 23,
+              "assists": 10,
               "matchups": {
                 "Akali": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 0
                 },
                 "Ahri": {
@@ -1648,11 +1651,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 5,
-              "wins": 4,
-              "kills": 83,
-              "deaths": 31,
-              "assists": 48,
+              "games": 6,
+              "wins": 5,
+              "kills": 94,
+              "deaths": 36,
+              "assists": 52,
               "matchups": {
                 "Orianna": {
                   "games": 1,
@@ -1667,8 +1670,8 @@
                   "wins": 0
                 },
                 "Katarina": {
-                  "games": 1,
-                  "wins": 1
+                  "games": 2,
+                  "wins": 2
                 },
                 "Twitch": {
                   "games": 1,
@@ -1937,6 +1940,19 @@
               "assists": 0,
               "matchups": {
                 "Kennen": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            },
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 15,
+              "deaths": 5,
+              "assists": 4,
+              "matchups": {
+                "Irelia": {
                   "games": 1,
                   "wins": 1
                 }
