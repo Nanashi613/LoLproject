@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 07:03 UTC",
+  "updated_at": "2026-12-21 16:58 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -185,7 +185,9 @@
     "ICE MELT#las:LA2_1645801220",
     "ICE MELT#las:LA2_1645793660",
     "ICE MELT#las:LA2_1645792293",
-    "Nanashi#cert:LA2_1646014184"
+    "Nanashi#cert:LA2_1646014184",
+    "Nanashi#cert:LA2_1646049225",
+    "Nanashi#cert:LA2_1646041627"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -195,10 +197,30 @@
         "tier": "MASTER",
         "rank": "I",
         "lp": 492,
-        "wins": 187,
-        "losses": 174
+        "wins": 188,
+        "losses": 175
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646049225",
+          "timestamp": 1797871439695,
+          "champion": "Aatrox",
+          "lane": "TOP",
+          "opponent": "Zac",
+          "win": true,
+          "kda": "3/4/8",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646041627",
+          "timestamp": 1797869489757,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Yone",
+          "win": false,
+          "kda": "12/7/2",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646014184",
           "timestamp": 1797835089747,
@@ -428,26 +450,6 @@
           "win": false,
           "kda": "9/9/7",
           "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1644690225",
-          "timestamp": 1797368650971,
-          "champion": "Riven",
-          "lane": "MID",
-          "opponent": "Aurora",
-          "win": false,
-          "kda": "5/10/6",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1644368318",
-          "timestamp": 1797231587320,
-          "champion": "Veigar",
-          "lane": "MID",
-          "opponent": "Ahri",
-          "win": true,
-          "kda": "10/4/7",
-          "queue_id": 710
         }
       ],
       "champions": {
@@ -1108,11 +1110,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 5,
+              "games": 6,
               "wins": 4,
-              "kills": 31,
-              "deaths": 21,
-              "assists": 23,
+              "kills": 43,
+              "deaths": 28,
+              "assists": 25,
               "matchups": {
                 "Taliyah": {
                   "games": 1,
@@ -1133,6 +1135,10 @@
                 "Diana": {
                   "games": 1,
                   "wins": 1
+                },
+                "Yone": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -1268,13 +1274,17 @@
         "Aatrox": {
           "lanes": {
             "TOP": {
-              "games": 1,
-              "wins": 1,
-              "kills": 10,
-              "deaths": 5,
-              "assists": 4,
+              "games": 2,
+              "wins": 2,
+              "kills": 13,
+              "deaths": 9,
+              "assists": 12,
               "matchups": {
                 "DrMundo": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Zac": {
                   "games": 1,
                   "wins": 1
                 }
