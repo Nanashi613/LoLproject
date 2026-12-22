@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 11:49 UTC",
+  "updated_at": "2026-12-22 19:03 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -196,7 +196,11 @@
     "Nanashi#cert:LA2_1646181163",
     "Nanashi#cert:LA2_1646167724",
     "Nanashi#cert:LA2_1646162262",
-    "Nanashi#cert:LA2_1646150756"
+    "Nanashi#cert:LA2_1646150756",
+    "Nanashi#cert:LA2_1646286101",
+    "Nanashi#cert:LA2_1646276958",
+    "Nanashi#cert:LA2_1646275018",
+    "Nanashi#cert:LA2_1646267451"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -205,11 +209,51 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 472,
-        "wins": 190,
+        "lp": 552,
+        "wins": 194,
         "losses": 179
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646286101",
+          "timestamp": 1797964276904,
+          "champion": "Vladimir",
+          "lane": "MID",
+          "opponent": "Locke",
+          "win": true,
+          "kda": "2/4/0",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646276958",
+          "timestamp": 1797962095811,
+          "champion": "Ryze",
+          "lane": "MID",
+          "opponent": "Alistar",
+          "win": true,
+          "kda": "7/4/2",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646275018",
+          "timestamp": 1797959050478,
+          "champion": "Aurora",
+          "lane": "MID",
+          "opponent": "Swain",
+          "win": true,
+          "kda": "8/2/4",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646267451",
+          "timestamp": 1797957042338,
+          "champion": "Naafiri",
+          "lane": "MID",
+          "opponent": "Ezreal",
+          "win": true,
+          "kda": "22/7/4",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646181163",
           "timestamp": 1797907623855,
@@ -418,46 +462,6 @@
           "opponent": "Chogath",
           "win": true,
           "kda": "0/0/0",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645361843",
-          "timestamp": 1797615326533,
-          "champion": "Ryze",
-          "lane": "MID",
-          "opponent": "Zed",
-          "win": true,
-          "kda": "7/6/18",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645361008",
-          "timestamp": 1797613207802,
-          "champion": "Taliyah",
-          "lane": "JUNGLE",
-          "opponent": "Gragas",
-          "win": false,
-          "kda": "6/10/6",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645354253",
-          "timestamp": 1797609005815,
-          "champion": "Fiora",
-          "lane": "TOP",
-          "opponent": "Kled",
-          "win": false,
-          "kda": "14/7/4",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645168698",
-          "timestamp": 1797542495997,
-          "champion": "Locke",
-          "lane": "MID",
-          "opponent": "Sylas",
-          "win": true,
-          "kda": "16/9/13",
           "queue_id": 420
         }
       ],
@@ -1119,10 +1123,10 @@
         "Vladimir": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 0,
-              "kills": 10,
-              "deaths": 7,
+              "games": 3,
+              "wins": 1,
+              "kills": 12,
+              "deaths": 11,
               "assists": 5,
               "matchups": {
                 "Gwen": {
@@ -1132,6 +1136,10 @@
                 "Katarina": {
                   "games": 1,
                   "wins": 0
+                },
+                "Locke": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -1266,13 +1274,17 @@
         "Aurora": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 3,
-              "deaths": 6,
-              "assists": 15,
+              "games": 2,
+              "wins": 2,
+              "kills": 11,
+              "deaths": 8,
+              "assists": 19,
               "matchups": {
                 "Galio": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Swain": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1355,13 +1367,17 @@
         "Ryze": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 7,
-              "deaths": 6,
-              "assists": 18,
+              "games": 2,
+              "wins": 2,
+              "kills": 14,
+              "deaths": 10,
+              "assists": 20,
               "matchups": {
                 "Zed": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Alistar": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1447,6 +1463,23 @@
               "assists": 4,
               "matchups": {
                 "Orianna": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Naafiri": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 22,
+              "deaths": 7,
+              "assists": 4,
+              "matchups": {
+                "Ezreal": {
                   "games": 1,
                   "wins": 1
                 }
