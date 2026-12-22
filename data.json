@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 23:31 UTC",
+  "updated_at": "2026-12-22 04:13 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -192,7 +192,11 @@
     "Nanashi#cert:LA2_1646048962",
     "ICE MELT#las:LA2_1646071707",
     "ICE MELT#las:LA2_1646065606",
-    "ICE MELT#las:LA2_1646062300"
+    "ICE MELT#las:LA2_1646062300",
+    "Nanashi#cert:LA2_1646181163",
+    "Nanashi#cert:LA2_1646167724",
+    "Nanashi#cert:LA2_1646162262",
+    "Nanashi#cert:LA2_1646150756"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -201,11 +205,51 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 492,
-        "wins": 189,
-        "losses": 176
+        "lp": 472,
+        "wins": 190,
+        "losses": 179
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646181163",
+          "timestamp": 1797907623855,
+          "champion": "Jayce",
+          "lane": "TOP",
+          "opponent": "Olaf",
+          "win": false,
+          "kda": "2/7/0",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646167724",
+          "timestamp": 1797905959488,
+          "champion": "Zed",
+          "lane": "TOP",
+          "opponent": "Ornn",
+          "win": false,
+          "kda": "2/2/1",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646162262",
+          "timestamp": 1797904224742,
+          "champion": "Sylas",
+          "lane": "MID",
+          "opponent": "Orianna",
+          "win": true,
+          "kda": "5/3/4",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646150756",
+          "timestamp": 1797902912447,
+          "champion": "Vladimir",
+          "lane": "MID",
+          "opponent": "Katarina",
+          "win": false,
+          "kda": "4/3/1",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646051991",
           "timestamp": 1797875216367,
@@ -414,46 +458,6 @@
           "opponent": "Sylas",
           "win": true,
           "kda": "16/9/13",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645159782",
-          "timestamp": 1797539725514,
-          "champion": "Jayce",
-          "lane": "MID",
-          "opponent": "Anivia",
-          "win": true,
-          "kda": "5/5/10",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645157141",
-          "timestamp": 1797537593758,
-          "champion": "Vi",
-          "lane": "MID",
-          "opponent": "Malzahar",
-          "win": true,
-          "kda": "10/3/3",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645146779",
-          "timestamp": 1797535523057,
-          "champion": "Zed",
-          "lane": "MID",
-          "opponent": "Anivia",
-          "win": false,
-          "kda": "9/7/6",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645139586",
-          "timestamp": 1797533117352,
-          "champion": "Azir",
-          "lane": "TOP",
-          "opponent": "Garen",
-          "win": false,
-          "kda": "9/7/6",
           "queue_id": 420
         }
       ],
@@ -701,13 +705,17 @@
               }
             },
             "TOP": {
-              "games": 1,
+              "games": 2,
               "wins": 0,
-              "kills": 5,
-              "deaths": 6,
+              "kills": 7,
+              "deaths": 13,
               "assists": 11,
               "matchups": {
                 "Riven": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Olaf": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1111,13 +1119,17 @@
         "Vladimir": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 0,
-              "kills": 6,
-              "deaths": 4,
-              "assists": 4,
+              "kills": 10,
+              "deaths": 7,
+              "assists": 5,
               "matchups": {
                 "Gwen": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Katarina": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1193,6 +1205,19 @@
                   "wins": 1
                 },
                 "Anivia": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            },
+            "TOP": {
+              "games": 1,
+              "wins": 0,
+              "kills": 2,
+              "deaths": 2,
+              "assists": 1,
+              "matchups": {
+                "Ornn": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1405,6 +1430,23 @@
               "assists": 8,
               "matchups": {
                 "Kayn": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Sylas": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 5,
+              "deaths": 3,
+              "assists": 4,
+              "matchups": {
+                "Orianna": {
                   "games": 1,
                   "wins": 1
                 }
