@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 19:03 UTC",
+  "updated_at": "2026-12-22 23:53 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -200,7 +200,11 @@
     "Nanashi#cert:LA2_1646286101",
     "Nanashi#cert:LA2_1646276958",
     "Nanashi#cert:LA2_1646275018",
-    "Nanashi#cert:LA2_1646267451"
+    "Nanashi#cert:LA2_1646267451",
+    "Nanashi#cert:LA2_1646303390",
+    "Nanashi#cert:LA2_1646293892",
+    "Nanashi#cert:LA2_1646288821",
+    "ICE MELT#las:LA2_1646338142"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -209,11 +213,41 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 552,
-        "wins": 194,
-        "losses": 179
+        "lp": 532,
+        "wins": 195,
+        "losses": 181
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646303390",
+          "timestamp": 1797970570314,
+          "champion": "Gwen",
+          "lane": "MID",
+          "opponent": "TwistedFate",
+          "win": false,
+          "kda": "3/0/1",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646293892",
+          "timestamp": 1797968866509,
+          "champion": "Akali",
+          "lane": "MID",
+          "opponent": "Akshan",
+          "win": false,
+          "kda": "12/12/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646288821",
+          "timestamp": 1797966516531,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Syndra",
+          "win": true,
+          "kda": "12/5/6",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646286101",
           "timestamp": 1797964276904,
@@ -432,36 +466,6 @@
           "opponent": "Singed",
           "win": false,
           "kda": "5/2/1",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645375762",
-          "timestamp": 1797620304043,
-          "champion": "Yasuo",
-          "lane": "MID",
-          "opponent": "Viktor",
-          "win": true,
-          "kda": "4/4/6",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645369825",
-          "timestamp": 1797618001758,
-          "champion": "Aatrox",
-          "lane": "TOP",
-          "opponent": "DrMundo",
-          "win": true,
-          "kda": "10/5/4",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645371471",
-          "timestamp": 1797616041528,
-          "champion": "Illaoi",
-          "lane": "MID",
-          "opponent": "Chogath",
-          "win": true,
-          "kda": "0/0/0",
           "queue_id": 420
         }
       ],
@@ -1008,13 +1012,17 @@
         "Akali": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 0,
-              "kills": 11,
-              "deaths": 8,
-              "assists": 1,
+              "kills": 23,
+              "deaths": 20,
+              "assists": 7,
               "matchups": {
                 "Fizz": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Akshan": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1148,11 +1156,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 6,
-              "wins": 4,
-              "kills": 43,
-              "deaths": 28,
-              "assists": 25,
+              "games": 7,
+              "wins": 5,
+              "kills": 55,
+              "deaths": 33,
+              "assists": 31,
               "matchups": {
                 "Taliyah": {
                   "games": 1,
@@ -1177,6 +1185,10 @@
                 "Yone": {
                   "games": 1,
                   "wins": 0
+                },
+                "Syndra": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -1486,6 +1498,23 @@
               }
             }
           }
+        },
+        "Gwen": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 3,
+              "deaths": 0,
+              "assists": 1,
+              "matchups": {
+                "TwistedFate": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -1494,12 +1523,22 @@
       "platform": "LA2",
       "rank": {
         "tier": "DIAMOND",
-        "rank": "II",
-        "lp": 13,
+        "rank": "III",
+        "lp": 98,
         "wins": 23,
-        "losses": 14
+        "losses": 15
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646338142",
+          "timestamp": 1797981174530,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Sylas",
+          "win": false,
+          "kda": "13/5/4",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646071707",
           "timestamp": 1797882570709,
@@ -1739,16 +1778,6 @@
           "win": true,
           "kda": "19/5/10",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642023786",
-          "timestamp": 1796479216990,
-          "champion": "Qiyana",
-          "lane": "MID",
-          "opponent": "Lissandra",
-          "win": true,
-          "kda": "10/3/4",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -1776,11 +1805,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 6,
+              "games": 7,
               "wins": 5,
-              "kills": 94,
-              "deaths": 36,
-              "assists": 52,
+              "kills": 107,
+              "deaths": 41,
+              "assists": 56,
               "matchups": {
                 "Orianna": {
                   "games": 1,
@@ -1801,6 +1830,10 @@
                 "Twitch": {
                   "games": 1,
                   "wins": 1
+                },
+                "Sylas": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             },
