@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 00:07 UTC",
+  "updated_at": "2026-12-24 06:25 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -206,7 +206,13 @@
     "Nanashi#cert:LA2_1646288821",
     "ICE MELT#las:LA2_1646338142",
     "Nanashi#cert:LA2_1646555708",
-    "ICE MELT#las:LA2_1646544573"
+    "ICE MELT#las:LA2_1646544573",
+    "Nanashi#cert:LA2_1646657434",
+    "Nanashi#cert:LA2_1646611614",
+    "Nanashi#cert:LA2_1646600331",
+    "Nanashi#cert:LA2_1646587271",
+    "Nanashi#cert:LA2_1646576545",
+    "Nanashi#cert:LA2_1646568389"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -215,11 +221,71 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 572,
-        "wins": 196,
-        "losses": 181
+        "lp": 526,
+        "wins": 198,
+        "losses": 185
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646657434",
+          "timestamp": 1798089948477,
+          "champion": "Zyra",
+          "lane": "JUNGLE",
+          "opponent": "Qiyana",
+          "win": false,
+          "kda": "2/5/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646611614",
+          "timestamp": 1798081571678,
+          "champion": "Azir",
+          "lane": "TOP",
+          "opponent": "Fiora",
+          "win": false,
+          "kda": "7/6/8",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646600331",
+          "timestamp": 1798078828614,
+          "champion": "Azir",
+          "lane": "TOP",
+          "opponent": "Sion",
+          "win": false,
+          "kda": "5/3/7",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646587271",
+          "timestamp": 1798076516022,
+          "champion": "Mel",
+          "lane": "MID",
+          "opponent": "Katarina",
+          "win": true,
+          "kda": "10/5/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646576545",
+          "timestamp": 1798074129334,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Rakan",
+          "win": false,
+          "kda": "6/9/8",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646568389",
+          "timestamp": 1798071509759,
+          "champion": "Hwei",
+          "lane": "MID",
+          "opponent": "Azir",
+          "win": true,
+          "kda": "6/6/6",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646555708",
           "timestamp": 1798069402796,
@@ -409,66 +475,6 @@
           "win": false,
           "kda": "12/7/7",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645495618",
-          "timestamp": 1797651967069,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Ahri",
-          "win": true,
-          "kda": "12/3/3",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645483914",
-          "timestamp": 1797649877482,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Diana",
-          "win": true,
-          "kda": "11/3/4",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645474688",
-          "timestamp": 1797647890483,
-          "champion": "Fiora",
-          "lane": "TOP",
-          "opponent": "Yone",
-          "win": false,
-          "kda": "8/9/1",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645405547",
-          "timestamp": 1797629576006,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Yasuo",
-          "win": true,
-          "kda": "3/5/7",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645396521",
-          "timestamp": 1797627060860,
-          "champion": "Locke",
-          "lane": "MID",
-          "opponent": "Leblanc",
-          "win": true,
-          "kda": "17/9/11",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645386738",
-          "timestamp": 1797624209482,
-          "champion": "Veigar",
-          "lane": "MID",
-          "opponent": "Ahri",
-          "win": true,
-          "kda": "7/7/14",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -525,17 +531,25 @@
         "Azir": {
           "lanes": {
             "TOP": {
-              "games": 2,
+              "games": 4,
               "wins": 0,
-              "kills": 18,
-              "deaths": 13,
-              "assists": 14,
+              "kills": 30,
+              "deaths": 22,
+              "assists": 29,
               "matchups": {
                 "Vayne": {
                   "games": 1,
                   "wins": 0
                 },
                 "Garen": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Fiora": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Sion": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1158,11 +1172,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 7,
+              "games": 8,
               "wins": 5,
-              "kills": 55,
-              "deaths": 33,
-              "assists": 31,
+              "kills": 61,
+              "deaths": 42,
+              "assists": 39,
               "matchups": {
                 "Taliyah": {
                   "games": 1,
@@ -1191,6 +1205,10 @@
                 "Syndra": {
                   "games": 1,
                   "wins": 1
+                },
+                "Rakan": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -1517,6 +1535,57 @@
                 "TwistedFate": {
                   "games": 1,
                   "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Zyra": {
+          "lanes": {
+            "JUNGLE": {
+              "games": 1,
+              "wins": 0,
+              "kills": 2,
+              "deaths": 5,
+              "assists": 6,
+              "matchups": {
+                "Qiyana": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Mel": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 10,
+              "deaths": 5,
+              "assists": 6,
+              "matchups": {
+                "Katarina": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Hwei": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 6,
+              "deaths": 6,
+              "assists": 6,
+              "matchups": {
+                "Azir": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
