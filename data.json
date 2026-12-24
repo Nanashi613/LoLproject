@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 19:42 UTC",
+  "updated_at": "2026-12-24 00:07 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -204,7 +204,9 @@
     "Nanashi#cert:LA2_1646303390",
     "Nanashi#cert:LA2_1646293892",
     "Nanashi#cert:LA2_1646288821",
-    "ICE MELT#las:LA2_1646338142"
+    "ICE MELT#las:LA2_1646338142",
+    "Nanashi#cert:LA2_1646555708",
+    "ICE MELT#las:LA2_1646544573"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -213,11 +215,21 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 532,
-        "wins": 195,
+        "lp": 572,
+        "wins": 196,
         "losses": 181
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646555708",
+          "timestamp": 1798069402796,
+          "champion": "Brand",
+          "lane": "SUPP",
+          "opponent": "Qiyana",
+          "win": true,
+          "kda": "8/9/12",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646303390",
           "timestamp": 1797970570314,
@@ -456,16 +468,6 @@
           "opponent": "Ahri",
           "win": true,
           "kda": "7/7/14",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645387059",
-          "timestamp": 1797621992364,
-          "champion": "Olaf",
-          "lane": "TOP",
-          "opponent": "Singed",
-          "win": false,
-          "kda": "5/2/1",
           "queue_id": 420
         }
       ],
@@ -1434,13 +1436,17 @@
         "Brand": {
           "lanes": {
             "SUPP": {
-              "games": 1,
-              "wins": 1,
-              "kills": 3,
-              "deaths": 8,
-              "assists": 21,
+              "games": 2,
+              "wins": 2,
+              "kills": 11,
+              "deaths": 17,
+              "assists": 33,
               "matchups": {
                 "Lulu": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Qiyana": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1524,11 +1530,21 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 98,
+        "lp": 82,
         "wins": 23,
-        "losses": 15
+        "losses": 16
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646544573",
+          "timestamp": 1798065575788,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Syndra",
+          "win": false,
+          "kda": "11/10/3",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646338142",
           "timestamp": 1797981174530,
@@ -1768,16 +1784,6 @@
           "win": true,
           "kda": "16/5/14",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642026457",
-          "timestamp": 1796481846772,
-          "champion": "Locke",
-          "lane": "MID",
-          "opponent": "Jayce",
-          "win": true,
-          "kda": "19/5/10",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -1805,11 +1811,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 7,
+              "games": 8,
               "wins": 5,
-              "kills": 107,
-              "deaths": 41,
-              "assists": 56,
+              "kills": 118,
+              "deaths": 51,
+              "assists": 59,
               "matchups": {
                 "Orianna": {
                   "games": 1,
@@ -1832,6 +1838,10 @@
                   "wins": 1
                 },
                 "Sylas": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Syndra": {
                   "games": 1,
                   "wins": 0
                 }
