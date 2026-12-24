@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:22 UTC",
+  "updated_at": "2026-12-24 20:15 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -212,7 +212,11 @@
     "Nanashi#cert:LA2_1646600331",
     "Nanashi#cert:LA2_1646587271",
     "Nanashi#cert:LA2_1646576545",
-    "Nanashi#cert:LA2_1646568389"
+    "Nanashi#cert:LA2_1646568389",
+    "Nanashi#cert:LA2_1646716493",
+    "Nanashi#cert:LA2_1646713154",
+    "Nanashi#cert:LA2_1646704758",
+    "Nanashi#cert:LA2_1646703195"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -221,11 +225,51 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 526,
-        "wins": 198,
-        "losses": 185
+        "lp": 483,
+        "wins": 199,
+        "losses": 188
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1646716493",
+          "timestamp": 1798133340687,
+          "champion": "Zed",
+          "lane": "TOP",
+          "opponent": "Ambessa",
+          "win": false,
+          "kda": "5/8/7",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646713154",
+          "timestamp": 1798130243257,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Sylas",
+          "win": false,
+          "kda": "8/5/2",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646704758",
+          "timestamp": 1798127886777,
+          "champion": "Olaf",
+          "lane": "TOP",
+          "opponent": "Singed",
+          "win": true,
+          "kda": "5/4/7",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1646703195",
+          "timestamp": 1798125324159,
+          "champion": "Tryndamere",
+          "lane": "MID",
+          "opponent": "Katarina",
+          "win": false,
+          "kda": "1/8/1",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646657434",
           "timestamp": 1798089948477,
@@ -435,46 +479,6 @@
           "win": true,
           "kda": "3/4/8",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646041627",
-          "timestamp": 1797869489757,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Yone",
-          "win": false,
-          "kda": "12/7/2",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646014184",
-          "timestamp": 1797835089747,
-          "champion": "Locke",
-          "lane": "MID",
-          "opponent": "TahmKench",
-          "win": false,
-          "kda": "11/9/7",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1645520258",
-          "timestamp": 1797657126140,
-          "champion": "Brand",
-          "lane": "SUPP",
-          "opponent": "Lulu",
-          "win": true,
-          "kda": "3/8/21",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1645506493",
-          "timestamp": 1797654440559,
-          "champion": "Ryze",
-          "lane": "TOP",
-          "opponent": "Kennen",
-          "win": false,
-          "kda": "12/7/7",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -661,13 +665,17 @@
         "Tryndamere": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 0,
-              "kills": 9,
-              "deaths": 13,
-              "assists": 14,
+              "kills": 10,
+              "deaths": 21,
+              "assists": 15,
               "matchups": {
                 "Ekko": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Katarina": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1172,11 +1180,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 8,
+              "games": 9,
               "wins": 5,
-              "kills": 61,
-              "deaths": 42,
-              "assists": 39,
+              "kills": 69,
+              "deaths": 47,
+              "assists": 41,
               "matchups": {
                 "Taliyah": {
                   "games": 1,
@@ -1207,6 +1215,10 @@
                   "wins": 1
                 },
                 "Rakan": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Sylas": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1251,13 +1263,17 @@
               }
             },
             "TOP": {
-              "games": 1,
+              "games": 2,
               "wins": 0,
-              "kills": 2,
-              "deaths": 2,
-              "assists": 1,
+              "kills": 7,
+              "deaths": 10,
+              "assists": 8,
               "matchups": {
                 "Ornn": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Ambessa": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1344,15 +1360,15 @@
         "Olaf": {
           "lanes": {
             "TOP": {
-              "games": 1,
-              "wins": 0,
-              "kills": 5,
-              "deaths": 2,
-              "assists": 1,
+              "games": 2,
+              "wins": 1,
+              "kills": 10,
+              "deaths": 6,
+              "assists": 8,
               "matchups": {
                 "Singed": {
-                  "games": 1,
-                  "wins": 0
+                  "games": 2,
+                  "wins": 1
                 }
               }
             }
