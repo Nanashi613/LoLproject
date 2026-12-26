@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 13:30 UTC",
+  "updated_at": "2026-12-26 18:23 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -219,7 +219,10 @@
     "Nanashi#cert:LA2_1646703195",
     "Nanashi#cert:LA2_1647099989",
     "Nanashi#cert:LA2_1647092019",
-    "Nanashi#cert:LA2_1647070881"
+    "Nanashi#cert:LA2_1647070881",
+    "ICE MELT#las:LA2_1647163749",
+    "ICE MELT#las:LA2_1647160206",
+    "ICE MELT#las:LA2_1647154452"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -1630,11 +1633,41 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 82,
-        "wins": 23,
-        "losses": 16
+        "lp": 73,
+        "wins": 24,
+        "losses": 18
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1647163749",
+          "timestamp": 1798309304638,
+          "champion": "Naafiri",
+          "lane": "JUNGLE",
+          "opponent": "JarvanIV",
+          "win": false,
+          "kda": "12/6/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1647160206",
+          "timestamp": 1798307204924,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Vladimir",
+          "win": false,
+          "kda": "7/5/3",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1647154452",
+          "timestamp": 1798304874269,
+          "champion": "Locke",
+          "lane": "MID",
+          "opponent": "Veigar",
+          "win": true,
+          "kda": "12/2/6",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1646544573",
           "timestamp": 1798065575788,
@@ -1854,36 +1887,6 @@
           "win": true,
           "kda": "13/5/7",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642272702",
-          "timestamp": 1796570057449,
-          "champion": "Annie",
-          "lane": "MID",
-          "opponent": "Akshan",
-          "win": true,
-          "kda": "9/9/15",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642269160",
-          "timestamp": 1796564945006,
-          "champion": "Kayle",
-          "lane": "TOP",
-          "opponent": "Sylas",
-          "win": false,
-          "kda": "6/8/7",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642031410",
-          "timestamp": 1796485122375,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Viktor",
-          "win": true,
-          "kda": "16/5/14",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -1911,11 +1914,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 8,
+              "games": 9,
               "wins": 5,
-              "kills": 118,
-              "deaths": 51,
-              "assists": 59,
+              "kills": 125,
+              "deaths": 56,
+              "assists": 62,
               "matchups": {
                 "Orianna": {
                   "games": 1,
@@ -1942,6 +1945,10 @@
                   "wins": 0
                 },
                 "Syndra": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Vladimir": {
                   "games": 1,
                   "wins": 0
                 }
@@ -2100,13 +2107,17 @@
         "Locke": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 19,
-              "deaths": 5,
-              "assists": 10,
+              "games": 2,
+              "wins": 2,
+              "kills": 31,
+              "deaths": 7,
+              "assists": 16,
               "matchups": {
                 "Jayce": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Veigar": {
                   "games": 1,
                   "wins": 1
                 }
@@ -2321,6 +2332,23 @@
                 "Galio": {
                   "games": 1,
                   "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Naafiri": {
+          "lanes": {
+            "JUNGLE": {
+              "games": 1,
+              "wins": 0,
+              "kills": 12,
+              "deaths": 6,
+              "assists": 6,
+              "matchups": {
+                "JarvanIV": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
