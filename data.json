@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:16 UTC",
+  "updated_at": "2026-12-26 06:18 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -216,7 +216,10 @@
     "Nanashi#cert:LA2_1646716493",
     "Nanashi#cert:LA2_1646713154",
     "Nanashi#cert:LA2_1646704758",
-    "Nanashi#cert:LA2_1646703195"
+    "Nanashi#cert:LA2_1646703195",
+    "Nanashi#cert:LA2_1647099989",
+    "Nanashi#cert:LA2_1647092019",
+    "Nanashi#cert:LA2_1647070881"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -230,6 +233,36 @@
         "losses": 188
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1647099989",
+          "timestamp": 1798264942397,
+          "champion": "Veigar",
+          "lane": "MID",
+          "opponent": "Akali",
+          "win": true,
+          "kda": "4/6/10",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1647092019",
+          "timestamp": 1798262202397,
+          "champion": "Sylas",
+          "lane": "MID",
+          "opponent": "Yasuo",
+          "win": true,
+          "kda": "12/3/15",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1647070881",
+          "timestamp": 1798259142865,
+          "champion": "Sylas",
+          "lane": "MID",
+          "opponent": "Ahri",
+          "win": false,
+          "kda": "8/7/6",
+          "queue_id": 710
+        },
         {
           "match_id": "LA2_1646716493",
           "timestamp": 1798133340687,
@@ -448,36 +481,6 @@
           "opponent": "Katarina",
           "win": false,
           "kda": "4/3/1",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646051991",
-          "timestamp": 1797875216367,
-          "champion": "Jayce",
-          "lane": "TOP",
-          "opponent": "Riven",
-          "win": false,
-          "kda": "5/6/11",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646048962",
-          "timestamp": 1797872929387,
-          "champion": "Talon",
-          "lane": "JUNGLE",
-          "opponent": "Kayn",
-          "win": true,
-          "kda": "8/1/8",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646049225",
-          "timestamp": 1797871439695,
-          "champion": "Aatrox",
-          "lane": "TOP",
-          "opponent": "Zac",
-          "win": true,
-          "kda": "3/4/8",
           "queue_id": 420
         }
       ],
@@ -1284,11 +1287,11 @@
         "Veigar": {
           "lanes": {
             "MID": {
-              "games": 3,
-              "wins": 3,
-              "kills": 24,
-              "deaths": 13,
-              "assists": 28,
+              "games": 4,
+              "wins": 4,
+              "kills": 28,
+              "deaths": 19,
+              "assists": 38,
               "matchups": {
                 "Galio": {
                   "games": 1,
@@ -1297,6 +1300,10 @@
                 "Ahri": {
                   "games": 2,
                   "wins": 2
+                },
+                "Akali": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -1508,15 +1515,23 @@
         "Sylas": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 5,
-              "deaths": 3,
-              "assists": 4,
+              "games": 3,
+              "wins": 2,
+              "kills": 25,
+              "deaths": 13,
+              "assists": 25,
               "matchups": {
                 "Orianna": {
                   "games": 1,
                   "wins": 1
+                },
+                "Yasuo": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Ahri": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -2318,8 +2333,8 @@
       "platform": "LA2",
       "rank": {
         "tier": "DIAMOND",
-        "rank": "III",
-        "lp": 27,
+        "rank": "IV",
+        "lp": 75,
         "wins": 6,
         "losses": 3
       },
