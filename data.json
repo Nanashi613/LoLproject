@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 15:38 UTC",
+  "updated_at": "2026-12-27 20:06 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -222,7 +222,9 @@
     "Nanashi#cert:LA2_1647070881",
     "ICE MELT#las:LA2_1647163749",
     "ICE MELT#las:LA2_1647160206",
-    "ICE MELT#las:LA2_1647154452"
+    "ICE MELT#las:LA2_1647154452",
+    "ICE MELT#las:LA2_1647399581",
+    "ICE MELT#las:LA2_1647396196"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -1633,11 +1635,31 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 73,
+        "lp": 39,
         "wins": 24,
-        "losses": 18
+        "losses": 20
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1647399581",
+          "timestamp": 1798389220227,
+          "champion": "Aurora",
+          "lane": "MID",
+          "opponent": "Leblanc",
+          "win": false,
+          "kda": "4/4/4",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1647396196",
+          "timestamp": 1798387487498,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Zed",
+          "win": false,
+          "kda": "7/7/4",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1647163749",
           "timestamp": 1798309304638,
@@ -1867,26 +1889,6 @@
           "win": false,
           "kda": "8/10/4",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642285347",
-          "timestamp": 1796574689816,
-          "champion": "Yone",
-          "lane": "MID",
-          "opponent": "Kassadin",
-          "win": true,
-          "kda": "22/5/4",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642279412",
-          "timestamp": 1796572536155,
-          "champion": "Qiyana",
-          "lane": "JUNGLE",
-          "opponent": "Chogath",
-          "win": true,
-          "kda": "13/5/7",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -1914,11 +1916,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 9,
+              "games": 10,
               "wins": 5,
-              "kills": 125,
-              "deaths": 56,
-              "assists": 62,
+              "kills": 132,
+              "deaths": 63,
+              "assists": 66,
               "matchups": {
                 "Orianna": {
                   "games": 1,
@@ -1949,6 +1951,10 @@
                   "wins": 0
                 },
                 "Vladimir": {
+                  "games": 1,
+                  "wins": 0
+                },
+                "Zed": {
                   "games": 1,
                   "wins": 0
                 }
@@ -2323,15 +2329,19 @@
         "Aurora": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 1,
-              "kills": 17,
-              "deaths": 3,
-              "assists": 12,
+              "kills": 21,
+              "deaths": 7,
+              "assists": 16,
               "matchups": {
                 "Galio": {
                   "games": 1,
                   "wins": 1
+                },
+                "Leblanc": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
