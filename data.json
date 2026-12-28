@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 20:06 UTC",
+  "updated_at": "2026-12-28 00:02 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -224,7 +224,12 @@
     "ICE MELT#las:LA2_1647160206",
     "ICE MELT#las:LA2_1647154452",
     "ICE MELT#las:LA2_1647399581",
-    "ICE MELT#las:LA2_1647396196"
+    "ICE MELT#las:LA2_1647396196",
+    "Nanashi#cert:LA2_1647460279",
+    "Nanashi#cert:LA2_1647443806",
+    "Rain雨#71st:LA2_1647492130",
+    "Rain雨#71st:LA2_1647480105",
+    "Rain雨#71st:LA2_1647469527"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -238,6 +243,26 @@
         "losses": 188
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1647460279",
+          "timestamp": 1798406603604,
+          "champion": "Vex",
+          "lane": "MID",
+          "opponent": "Akshan",
+          "win": true,
+          "kda": "5/7/8",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1647443806",
+          "timestamp": 1798404264942,
+          "champion": "Syndra",
+          "lane": "MID",
+          "opponent": "Qiyana",
+          "win": false,
+          "kda": "8/5/6",
+          "queue_id": 710
+        },
         {
           "match_id": "LA2_1647099989",
           "timestamp": 1798264942397,
@@ -466,26 +491,6 @@
           "opponent": "Ornn",
           "win": false,
           "kda": "2/2/1",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646162262",
-          "timestamp": 1797904224742,
-          "champion": "Sylas",
-          "lane": "MID",
-          "opponent": "Orianna",
-          "win": true,
-          "kda": "5/3/4",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646150756",
-          "timestamp": 1797902912447,
-          "champion": "Vladimir",
-          "lane": "MID",
-          "opponent": "Katarina",
-          "win": false,
-          "kda": "4/3/1",
           "queue_id": 420
         }
       ],
@@ -1626,6 +1631,40 @@
               }
             }
           }
+        },
+        "Vex": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 5,
+              "deaths": 7,
+              "assists": 8,
+              "matchups": {
+                "Akshan": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Syndra": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 8,
+              "deaths": 5,
+              "assists": 6,
+              "matchups": {
+                "Qiyana": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -2378,6 +2417,36 @@
       },
       "recent_matches": [
         {
+          "match_id": "LA2_1647492130",
+          "timestamp": 1798413276963,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Akali",
+          "win": false,
+          "kda": "2/7/4",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1647480105",
+          "timestamp": 1798411131296,
+          "champion": "FiddleSticks",
+          "lane": "MID",
+          "opponent": "Yasuo",
+          "win": true,
+          "kda": "10/10/12",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1647469527",
+          "timestamp": 1798408380881,
+          "champion": "Ryze",
+          "lane": "MID",
+          "opponent": "Vladimir",
+          "win": true,
+          "kda": "6/1/5",
+          "queue_id": 710
+        },
+        {
           "match_id": "LA2_1645466258",
           "timestamp": 1797645699846,
           "champion": "Yasuo",
@@ -2596,36 +2665,6 @@
           "win": false,
           "kda": "4/9/14",
           "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1641014754",
-          "timestamp": 1796082367076,
-          "champion": "Ahri",
-          "lane": "MID",
-          "opponent": "Zed",
-          "win": false,
-          "kda": "6/8/9",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1641008190",
-          "timestamp": 1796079816199,
-          "champion": "Ezreal",
-          "lane": "MID",
-          "opponent": "Aurora",
-          "win": false,
-          "kda": "25/6/7",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1640971745",
-          "timestamp": 1796067843541,
-          "champion": "Draven",
-          "lane": "MID",
-          "opponent": "Viktor",
-          "win": true,
-          "kda": "17/7/4",
-          "queue_id": 440
         }
       ],
       "champions": {
@@ -2818,15 +2857,19 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 1,
-              "kills": 20,
-              "deaths": 5,
-              "assists": 4,
+              "kills": 22,
+              "deaths": 12,
+              "assists": 8,
               "matchups": {
                 "Sylas": {
                   "games": 1,
                   "wins": 1
+                },
+                "Akali": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -3090,13 +3133,17 @@
         "Ryze": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 1,
-              "kills": 0,
-              "deaths": 0,
-              "assists": 0,
+              "games": 2,
+              "wins": 2,
+              "kills": 6,
+              "deaths": 1,
+              "assists": 5,
               "matchups": {
                 "Yasuo": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Vladimir": {
                   "games": 1,
                   "wins": 1
                 }
@@ -3150,6 +3197,23 @@
                 "Nami": {
                   "games": 1,
                   "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "FiddleSticks": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 1,
+              "kills": 10,
+              "deaths": 10,
+              "assists": 12,
+              "matchups": {
+                "Yasuo": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
