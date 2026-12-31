@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 15:11 UTC",
+  "updated_at": "2026-12-31 21:27 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -233,7 +233,12 @@
     "Nanashi#cert:LA2_1647544753",
     "Nanashi#cert:LA2_1647529851",
     "Nanashi#cert:LA2_1647522814",
-    "Nanashi#cert:LA2_1647516289"
+    "Nanashi#cert:LA2_1647516289",
+    "Nanashi#cert:LA2_1648406135",
+    "Nanashi#cert:LA2_1648400037",
+    "Nanashi#cert:LA2_1648387779",
+    "Nanashi#cert:LA2_1648379975",
+    "Nanashi#cert:LA2_1648373877"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -242,11 +247,61 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 541,
-        "wins": 202,
-        "losses": 189
+        "lp": 556,
+        "wins": 205,
+        "losses": 191
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1648406135",
+          "timestamp": 1798750194159,
+          "champion": "Velkoz",
+          "lane": "ADC",
+          "opponent": "Corki",
+          "win": true,
+          "kda": "7/3/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648400037",
+          "timestamp": 1798748277519,
+          "champion": "Velkoz",
+          "lane": "ADC",
+          "opponent": "Jhin",
+          "win": true,
+          "kda": "7/4/4",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648387779",
+          "timestamp": 1798746692976,
+          "champion": "Graves",
+          "lane": "MID",
+          "opponent": "Vladimir",
+          "win": false,
+          "kda": "8/10/1",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648379975",
+          "timestamp": 1798744439302,
+          "champion": "Vladimir",
+          "lane": "MID",
+          "opponent": "Ahri",
+          "win": false,
+          "kda": "5/6/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648373877",
+          "timestamp": 1798742086039,
+          "champion": "Ekko",
+          "lane": "MID",
+          "opponent": "Katarina",
+          "win": true,
+          "kda": "10/0/2",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1647544753",
           "timestamp": 1798424201240,
@@ -445,56 +500,6 @@
           "opponent": "Qiyana",
           "win": true,
           "kda": "8/9/12",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646303390",
-          "timestamp": 1797970570314,
-          "champion": "Gwen",
-          "lane": "MID",
-          "opponent": "TwistedFate",
-          "win": false,
-          "kda": "3/0/1",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646293892",
-          "timestamp": 1797968866509,
-          "champion": "Akali",
-          "lane": "MID",
-          "opponent": "Akshan",
-          "win": false,
-          "kda": "12/12/6",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646288821",
-          "timestamp": 1797966516531,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Syndra",
-          "win": true,
-          "kda": "12/5/6",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646286101",
-          "timestamp": 1797964276904,
-          "champion": "Vladimir",
-          "lane": "MID",
-          "opponent": "Locke",
-          "win": true,
-          "kda": "2/4/0",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646276958",
-          "timestamp": 1797962095811,
-          "champion": "Ryze",
-          "lane": "MID",
-          "opponent": "Alistar",
-          "win": true,
-          "kda": "7/4/2",
           "queue_id": 420
         }
       ],
@@ -1185,11 +1190,11 @@
         "Vladimir": {
           "lanes": {
             "MID": {
-              "games": 4,
+              "games": 5,
               "wins": 2,
-              "kills": 19,
-              "deaths": 18,
-              "assists": 16,
+              "kills": 24,
+              "deaths": 24,
+              "assists": 22,
               "matchups": {
                 "Gwen": {
                   "games": 1,
@@ -1206,6 +1211,10 @@
                 "Lissandra": {
                   "games": 1,
                   "wins": 1
+                },
+                "Ahri": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -1214,11 +1223,11 @@
         "Ekko": {
           "lanes": {
             "MID": {
-              "games": 9,
-              "wins": 5,
-              "kills": 69,
+              "games": 10,
+              "wins": 6,
+              "kills": 79,
               "deaths": 47,
-              "assists": 41,
+              "assists": 43,
               "matchups": {
                 "Taliyah": {
                   "games": 1,
@@ -1255,6 +1264,10 @@
                 "Sylas": {
                   "games": 1,
                   "wins": 0
+                },
+                "Katarina": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -1697,6 +1710,44 @@
               "assists": 6,
               "matchups": {
                 "Qiyana": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Velkoz": {
+          "lanes": {
+            "ADC": {
+              "games": 2,
+              "wins": 2,
+              "kills": 14,
+              "deaths": 7,
+              "assists": 10,
+              "matchups": {
+                "Corki": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Jhin": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Graves": {
+          "lanes": {
+            "MID": {
+              "games": 1,
+              "wins": 0,
+              "kills": 8,
+              "deaths": 10,
+              "assists": 1,
+              "matchups": {
+                "Vladimir": {
                   "games": 1,
                   "wins": 0
                 }
