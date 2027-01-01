@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:56 UTC",
+  "updated_at": "2027-01-01 18:05 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -241,7 +241,10 @@
     "Nanashi#cert:LA2_1648373877",
     "Nanashi#cert:LA2_1648422719",
     "Nanashi#cert:LA2_1648415171",
-    "ICE MELT#las:LA2_1648437055"
+    "ICE MELT#las:LA2_1648437055",
+    "Nanashi#cert:LA2_1648531145",
+    "Nanashi#cert:LA2_1648525401",
+    "Nanashi#cert:LA2_1648520718"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -250,11 +253,41 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 573,
-        "wins": 206,
-        "losses": 192
+        "lp": 550,
+        "wins": 207,
+        "losses": 194
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1648531145",
+          "timestamp": 1798822088385,
+          "champion": "Yasuo",
+          "lane": "ADC",
+          "opponent": "Jinx",
+          "win": false,
+          "kda": "6/5/2",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648525401",
+          "timestamp": 1798820901577,
+          "champion": "Aphelios",
+          "lane": "ADC",
+          "opponent": "Velkoz",
+          "win": true,
+          "kda": "13/8/9",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648520718",
+          "timestamp": 1798818115805,
+          "champion": "Jhin",
+          "lane": "ADC",
+          "opponent": "Kaisa",
+          "win": false,
+          "kda": "6/9/9",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1648422719",
           "timestamp": 1798755938343,
@@ -473,36 +506,6 @@
           "opponent": "Fiora",
           "win": false,
           "kda": "7/6/8",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646600331",
-          "timestamp": 1798078828614,
-          "champion": "Azir",
-          "lane": "TOP",
-          "opponent": "Sion",
-          "win": false,
-          "kda": "5/3/7",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646587271",
-          "timestamp": 1798076516022,
-          "champion": "Mel",
-          "lane": "MID",
-          "opponent": "Katarina",
-          "win": true,
-          "kda": "10/5/6",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646576545",
-          "timestamp": 1798074129334,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Rakan",
-          "win": false,
-          "kda": "6/9/8",
           "queue_id": 420
         }
       ],
@@ -887,6 +890,19 @@
                   "wins": 1
                 }
               }
+            },
+            "ADC": {
+              "games": 1,
+              "wins": 0,
+              "kills": 6,
+              "deaths": 5,
+              "assists": 2,
+              "matchups": {
+                "Jinx": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
             }
           }
         },
@@ -1040,13 +1056,17 @@
         "Aphelios": {
           "lanes": {
             "ADC": {
-              "games": 1,
-              "wins": 1,
-              "kills": 19,
-              "deaths": 5,
-              "assists": 8,
+              "games": 2,
+              "wins": 2,
+              "kills": 32,
+              "deaths": 13,
+              "assists": 17,
               "matchups": {
                 "Kaisa": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Velkoz": {
                   "games": 1,
                   "wins": 1
                 }
@@ -1783,6 +1803,23 @@
                 "Yone": {
                   "games": 1,
                   "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Jhin": {
+          "lanes": {
+            "ADC": {
+              "games": 1,
+              "wins": 0,
+              "kills": 6,
+              "deaths": 9,
+              "assists": 9,
+              "matchups": {
+                "Kaisa": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
