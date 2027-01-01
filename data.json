@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 21:27 UTC",
+  "updated_at": "2027-01-01 02:08 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -238,7 +238,10 @@
     "Nanashi#cert:LA2_1648400037",
     "Nanashi#cert:LA2_1648387779",
     "Nanashi#cert:LA2_1648379975",
-    "Nanashi#cert:LA2_1648373877"
+    "Nanashi#cert:LA2_1648373877",
+    "Nanashi#cert:LA2_1648422719",
+    "Nanashi#cert:LA2_1648415171",
+    "ICE MELT#las:LA2_1648437055"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -247,11 +250,31 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 556,
-        "wins": 205,
-        "losses": 191
+        "lp": 573,
+        "wins": 206,
+        "losses": 192
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1648422719",
+          "timestamp": 1798755938343,
+          "champion": "Quinn",
+          "lane": "TOP",
+          "opponent": "Yone",
+          "win": true,
+          "kda": "14/10/12",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648415171",
+          "timestamp": 1798752466848,
+          "champion": "KogMaw",
+          "lane": "ADC",
+          "opponent": "Ezreal",
+          "win": false,
+          "kda": "4/7/2",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1648406135",
           "timestamp": 1798750194159,
@@ -480,26 +503,6 @@
           "opponent": "Rakan",
           "win": false,
           "kda": "6/9/8",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646568389",
-          "timestamp": 1798071509759,
-          "champion": "Hwei",
-          "lane": "MID",
-          "opponent": "Azir",
-          "win": true,
-          "kda": "6/6/6",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646555708",
-          "timestamp": 1798069402796,
-          "champion": "Brand",
-          "lane": "SUPP",
-          "opponent": "Qiyana",
-          "win": true,
-          "kda": "8/9/12",
           "queue_id": 420
         }
       ],
@@ -1061,6 +1064,19 @@
               "assists": 4,
               "matchups": {
                 "Zed": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            },
+            "ADC": {
+              "games": 1,
+              "wins": 0,
+              "kills": 4,
+              "deaths": 7,
+              "assists": 2,
+              "matchups": {
+                "Ezreal": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1754,6 +1770,23 @@
               }
             }
           }
+        },
+        "Quinn": {
+          "lanes": {
+            "TOP": {
+              "games": 1,
+              "wins": 1,
+              "kills": 14,
+              "deaths": 10,
+              "assists": 12,
+              "matchups": {
+                "Yone": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -1763,11 +1796,21 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 39,
+        "lp": 21,
         "wins": 24,
-        "losses": 20
+        "losses": 21
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1648437055",
+          "timestamp": 1798758001388,
+          "champion": "Sylas",
+          "lane": "MID",
+          "opponent": "Akali",
+          "win": false,
+          "kda": "6/6/3",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1647399581",
           "timestamp": 1798389220227,
@@ -2007,30 +2050,20 @@
           "win": true,
           "kda": "18/5/10",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1642290465",
-          "timestamp": 1796576841199,
-          "champion": "Zed",
-          "lane": "MID",
-          "opponent": "Malphite",
-          "win": false,
-          "kda": "8/10/4",
-          "queue_id": 420
         }
       ],
       "champions": {
         "Sylas": {
           "lanes": {
             "MID": {
-              "games": 3,
+              "games": 4,
               "wins": 0,
-              "kills": 34,
-              "deaths": 23,
-              "assists": 10,
+              "kills": 40,
+              "deaths": 29,
+              "assists": 13,
               "matchups": {
                 "Akali": {
-                  "games": 2,
+                  "games": 3,
                   "wins": 0
                 },
                 "Ahri": {
