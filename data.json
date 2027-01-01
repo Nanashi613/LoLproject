@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 18:05 UTC",
+  "updated_at": "2027-01-01 23:52 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -244,7 +244,12 @@
     "ICE MELT#las:LA2_1648437055",
     "Nanashi#cert:LA2_1648531145",
     "Nanashi#cert:LA2_1648525401",
-    "Nanashi#cert:LA2_1648520718"
+    "Nanashi#cert:LA2_1648520718",
+    "Nanashi#cert:LA2_1648606876",
+    "Nanashi#cert:LA2_1648599638",
+    "PONGAN PHONK#aura:LA2_1648565469",
+    "PONGAN PHONK#aura:LA2_1648556424",
+    "PONGAN PHONK#aura:LA2_1648549352"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -253,11 +258,31 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 550,
-        "wins": 207,
+        "lp": 588,
+        "wins": 209,
         "losses": 194
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1648606876",
+          "timestamp": 1798847139046,
+          "champion": "Taliyah",
+          "lane": "ADC",
+          "opponent": "Ezreal",
+          "win": true,
+          "kda": "11/4/12",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648599638",
+          "timestamp": 1798844602063,
+          "champion": "Vladimir",
+          "lane": "ADC",
+          "opponent": "Xayah",
+          "win": true,
+          "kda": "5/3/11",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1648531145",
           "timestamp": 1798822088385,
@@ -487,26 +512,6 @@
           "win": false,
           "kda": "1/8/1",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646657434",
-          "timestamp": 1798089948477,
-          "champion": "Zyra",
-          "lane": "JUNGLE",
-          "opponent": "Qiyana",
-          "win": false,
-          "kda": "2/5/6",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646611614",
-          "timestamp": 1798081571678,
-          "champion": "Azir",
-          "lane": "TOP",
-          "opponent": "Fiora",
-          "win": false,
-          "kda": "7/6/8",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -698,6 +703,19 @@
                 "Yasuo": {
                   "games": 1,
                   "wins": 0
+                }
+              }
+            },
+            "ADC": {
+              "games": 1,
+              "wins": 1,
+              "kills": 11,
+              "deaths": 4,
+              "assists": 12,
+              "matchups": {
+                "Ezreal": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -1251,6 +1269,19 @@
                 "Ahri": {
                   "games": 1,
                   "wins": 0
+                }
+              }
+            },
+            "ADC": {
+              "games": 1,
+              "wins": 1,
+              "kills": 5,
+              "deaths": 3,
+              "assists": 11,
+              "matchups": {
+                "Xayah": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -3386,11 +3417,41 @@
       "rank": {
         "tier": "DIAMOND",
         "rank": "III",
-        "lp": 6,
-        "wins": 144,
-        "losses": 119
+        "lp": 29,
+        "wins": 146,
+        "losses": 120
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1648565469",
+          "timestamp": 1798836453828,
+          "champion": "Syndra",
+          "lane": "MID",
+          "opponent": "Locke",
+          "win": true,
+          "kda": "9/3/10",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648556424",
+          "timestamp": 1798833256721,
+          "champion": "Locke",
+          "lane": "MID",
+          "opponent": "Diana",
+          "win": true,
+          "kda": "20/4/6",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648549352",
+          "timestamp": 1798831138184,
+          "champion": "Velkoz",
+          "lane": "ADC",
+          "opponent": "Ashe",
+          "win": false,
+          "kda": "8/4/9",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1643099807",
           "timestamp": 1796833553850,
@@ -3610,47 +3671,17 @@
           "win": false,
           "kda": "5/4/2",
           "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1639230584",
-          "timestamp": 1795359811963,
-          "champion": "Aatrox",
-          "lane": "TOP",
-          "opponent": "Volibear",
-          "win": true,
-          "kda": "18/2/4",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1639226313",
-          "timestamp": 1795357794272,
-          "champion": "Yone",
-          "lane": "MID",
-          "opponent": "Orianna",
-          "win": true,
-          "kda": "17/4/7",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1639226083",
-          "timestamp": 1795355233215,
-          "champion": "Yasuo",
-          "lane": "MID",
-          "opponent": "TwistedFate",
-          "win": true,
-          "kda": "2/0/1",
-          "queue_id": 420
         }
       ],
       "champions": {
         "Syndra": {
           "lanes": {
             "MID": {
-              "games": 4,
-              "wins": 3,
-              "kills": 39,
-              "deaths": 6,
-              "assists": 26,
+              "games": 5,
+              "wins": 4,
+              "kills": 48,
+              "deaths": 9,
+              "assists": 36,
               "matchups": {
                 "Akali": {
                   "games": 1,
@@ -3665,6 +3696,10 @@
                   "wins": 1
                 },
                 "Yone": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Locke": {
                   "games": 1,
                   "wins": 1
                 }
@@ -3734,17 +3769,21 @@
         "Locke": {
           "lanes": {
             "MID": {
-              "games": 2,
-              "wins": 1,
-              "kills": 32,
-              "deaths": 6,
-              "assists": 4,
+              "games": 3,
+              "wins": 2,
+              "kills": 52,
+              "deaths": 10,
+              "assists": 10,
               "matchups": {
                 "Lux": {
                   "games": 1,
                   "wins": 0
                 },
                 "Veigar": {
+                  "games": 1,
+                  "wins": 1
+                },
+                "Diana": {
                   "games": 1,
                   "wins": 1
                 }
@@ -4003,6 +4042,23 @@
               "assists": 5,
               "matchups": {
                 "Jhin": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "Velkoz": {
+          "lanes": {
+            "ADC": {
+              "games": 1,
+              "wins": 0,
+              "kills": 8,
+              "deaths": 4,
+              "assists": 9,
+              "matchups": {
+                "Ashe": {
                   "games": 1,
                   "wins": 0
                 }
