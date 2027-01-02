@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 23:52 UTC",
+  "updated_at": "2027-01-02 05:44 UTC",
   "ddragon_version": "16.24.1",
   "processed_matches": [
     "Nanashi#cert:LA2_1642638785",
@@ -249,7 +249,14 @@
     "Nanashi#cert:LA2_1648599638",
     "PONGAN PHONK#aura:LA2_1648565469",
     "PONGAN PHONK#aura:LA2_1648556424",
-    "PONGAN PHONK#aura:LA2_1648549352"
+    "PONGAN PHONK#aura:LA2_1648549352",
+    "Nanashi#cert:LA2_1648708762",
+    "Nanashi#cert:LA2_1648693404",
+    "Nanashi#cert:LA2_1648637770",
+    "Nanashi#cert:LA2_1648630417",
+    "Nanashi#cert:LA2_1648619521",
+    "Rain雨#71st:LA2_1648684158",
+    "Rain雨#71st:LA2_1648663891"
   ],
   "accounts_data": {
     "Nanashi#cert": {
@@ -258,11 +265,61 @@
       "rank": {
         "tier": "MASTER",
         "rank": "I",
-        "lp": 588,
+        "lp": 546,
         "wins": 209,
-        "losses": 194
+        "losses": 196
       },
       "recent_matches": [
+        {
+          "match_id": "LA2_1648708762",
+          "timestamp": 1798866229879,
+          "champion": "AurelionSol",
+          "lane": "ADC",
+          "opponent": "Xayah",
+          "win": false,
+          "kda": "1/8/3",
+          "queue_id": 420
+        },
+        {
+          "match_id": "LA2_1648693404",
+          "timestamp": 1798863991598,
+          "champion": "Gwen",
+          "lane": "MID",
+          "opponent": "Anivia",
+          "win": true,
+          "kda": "8/5/5",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1648637770",
+          "timestamp": 1798854229113,
+          "champion": "Orianna",
+          "lane": "MID",
+          "opponent": "Zoe",
+          "win": false,
+          "kda": "8/5/8",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1648630417",
+          "timestamp": 1798851733062,
+          "champion": "Naafiri",
+          "lane": "MID",
+          "opponent": "Ezreal",
+          "win": false,
+          "kda": "8/6/4",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1648619521",
+          "timestamp": 1798849074191,
+          "champion": "Jayce",
+          "lane": "ADC",
+          "opponent": "Aphelios",
+          "win": false,
+          "kda": "8/6/3",
+          "queue_id": 420
+        },
         {
           "match_id": "LA2_1648606876",
           "timestamp": 1798847139046,
@@ -462,56 +519,6 @@
           "win": true,
           "kda": "12/3/15",
           "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1647070881",
-          "timestamp": 1798259142865,
-          "champion": "Sylas",
-          "lane": "MID",
-          "opponent": "Ahri",
-          "win": false,
-          "kda": "8/7/6",
-          "queue_id": 710
-        },
-        {
-          "match_id": "LA2_1646716493",
-          "timestamp": 1798133340687,
-          "champion": "Zed",
-          "lane": "TOP",
-          "opponent": "Ambessa",
-          "win": false,
-          "kda": "5/8/7",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646713154",
-          "timestamp": 1798130243257,
-          "champion": "Ekko",
-          "lane": "MID",
-          "opponent": "Sylas",
-          "win": false,
-          "kda": "8/5/2",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646704758",
-          "timestamp": 1798127886777,
-          "champion": "Olaf",
-          "lane": "TOP",
-          "opponent": "Singed",
-          "win": true,
-          "kda": "5/4/7",
-          "queue_id": 420
-        },
-        {
-          "match_id": "LA2_1646703195",
-          "timestamp": 1798125324159,
-          "champion": "Tryndamere",
-          "lane": "MID",
-          "opponent": "Katarina",
-          "win": false,
-          "kda": "1/8/1",
-          "queue_id": 420
         }
       ],
       "champions": {
@@ -539,11 +546,11 @@
         "Orianna": {
           "lanes": {
             "MID": {
-              "games": 4,
+              "games": 5,
               "wins": 2,
-              "kills": 36,
-              "deaths": 11,
-              "assists": 22,
+              "kills": 44,
+              "deaths": 16,
+              "assists": 30,
               "matchups": {
                 "Ekko": {
                   "games": 1,
@@ -560,6 +567,10 @@
                 "Lux": {
                   "games": 1,
                   "wins": 1
+                },
+                "Zoe": {
+                  "games": 1,
+                  "wins": 0
                 }
               }
             }
@@ -807,6 +818,19 @@
                   "wins": 0
                 },
                 "Olaf": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            },
+            "ADC": {
+              "games": 1,
+              "wins": 0,
+              "kills": 8,
+              "deaths": 6,
+              "assists": 3,
+              "matchups": {
+                "Aphelios": {
                   "games": 1,
                   "wins": 0
                 }
@@ -1655,14 +1679,14 @@
         "Naafiri": {
           "lanes": {
             "MID": {
-              "games": 1,
+              "games": 2,
               "wins": 1,
-              "kills": 22,
-              "deaths": 7,
-              "assists": 4,
+              "kills": 30,
+              "deaths": 13,
+              "assists": 8,
               "matchups": {
                 "Ezreal": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 1
                 }
               }
@@ -1685,15 +1709,19 @@
         "Gwen": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 0,
-              "kills": 3,
-              "deaths": 0,
-              "assists": 1,
+              "games": 2,
+              "wins": 1,
+              "kills": 11,
+              "deaths": 5,
+              "assists": 6,
               "matchups": {
                 "TwistedFate": {
                   "games": 1,
                   "wins": 0
+                },
+                "Anivia": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -1849,6 +1877,23 @@
               "assists": 9,
               "matchups": {
                 "Kaisa": {
+                  "games": 1,
+                  "wins": 0
+                }
+              }
+            }
+          }
+        },
+        "AurelionSol": {
+          "lanes": {
+            "ADC": {
+              "games": 1,
+              "wins": 0,
+              "kills": 1,
+              "deaths": 8,
+              "assists": 3,
+              "matchups": {
+                "Xayah": {
                   "games": 1,
                   "wins": 0
                 }
@@ -2607,6 +2652,26 @@
       },
       "recent_matches": [
         {
+          "match_id": "LA2_1648684158",
+          "timestamp": 1798861547502,
+          "champion": "Nocturne",
+          "lane": "TOP",
+          "opponent": "Heimerdinger",
+          "win": true,
+          "kda": "6/3/9",
+          "queue_id": 710
+        },
+        {
+          "match_id": "LA2_1648663891",
+          "timestamp": 1798859350547,
+          "champion": "Sylas",
+          "lane": "MID",
+          "opponent": "Locke",
+          "win": true,
+          "kda": "12/3/9",
+          "queue_id": 710
+        },
+        {
           "match_id": "LA2_1647492130",
           "timestamp": 1798413276963,
           "champion": "Ekko",
@@ -2834,26 +2899,6 @@
           "opponent": "Akali",
           "win": true,
           "kda": "10/9/15",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1641500708",
-          "timestamp": 1796266829540,
-          "champion": "Kayle",
-          "lane": "MID",
-          "opponent": "Syndra",
-          "win": true,
-          "kda": "5/6/8",
-          "queue_id": 440
-        },
-        {
-          "match_id": "LA2_1641024867",
-          "timestamp": 1796084710822,
-          "champion": "Sylas",
-          "lane": "MID",
-          "opponent": "Diana",
-          "win": false,
-          "kda": "4/9/14",
           "queue_id": 440
         }
       ],
@@ -3136,15 +3181,19 @@
         "Sylas": {
           "lanes": {
             "MID": {
-              "games": 1,
-              "wins": 0,
-              "kills": 4,
-              "deaths": 9,
-              "assists": 14,
+              "games": 2,
+              "wins": 1,
+              "kills": 16,
+              "deaths": 12,
+              "assists": 23,
               "matchups": {
                 "Diana": {
                   "games": 1,
                   "wins": 0
+                },
+                "Locke": {
+                  "games": 1,
+                  "wins": 1
                 }
               }
             }
@@ -3402,6 +3451,23 @@
               "assists": 12,
               "matchups": {
                 "Yasuo": {
+                  "games": 1,
+                  "wins": 1
+                }
+              }
+            }
+          }
+        },
+        "Nocturne": {
+          "lanes": {
+            "TOP": {
+              "games": 1,
+              "wins": 1,
+              "kills": 6,
+              "deaths": 3,
+              "assists": 9,
+              "matchups": {
+                "Heimerdinger": {
                   "games": 1,
                   "wins": 1
                 }
